@@ -1,20 +1,20 @@
 M3U Collector Processing Report
 Country: Mikhoul
-Generated: 2026-12-13 08:13:23
+Generated: 2026-12-14 08:47:39
 ============================================================
 
 PROCESSING STATISTICS
 -------------------------
-Total Lines Processed: 3012
-Total Channels Found: 1182
+Total Lines Processed: 3010
+Total Channels Found: 1181
 Parsing Errors: 0
-Urls Validated: 949
-Active Urls: 720
-Geo Blocked Urls: 98
-Validation Time: 168.82946372032166
-Inactive By Error: {'http_404': 123, 'http_400': 8, 'inactive': 44, 'invalid_content': 16, 'http_502': 1, 'http_503': 8, 'http_504': 4, 'http_500': 1, 'http_429': 24}
-Total Processing Time: 175.72867226600647
-Final Channel Count: 720
+Urls Validated: 948
+Active Urls: 743
+Geo Blocked Urls: 121
+Validation Time: 167.11118364334106
+Inactive By Error: {'http_404': 124, 'http_400': 8, 'inactive': 43, 'invalid_content': 16, 'http_502': 1, 'http_503': 8, 'http_504': 4, 'http_500': 1}
+Total Processing Time: 173.47491359710693
+Final Channel Count: 743
 Source Urls Processed: 8
 Total Skipped Urls: 107
 
@@ -50,9 +50,11 @@ Movies: 7 channels
 Animation;Comedy: 7 channels
 Séries Policières: 7 channels
 Crime & Mystère: 7 channels
+Nature & Travel: 7 channels
 Movies;Series: 6 channels
 Comedy: 6 channels
 Classic: 6 channels
+Daytime TV: 6 channels
 Voyages et Gastronomie: 5 channels
 TV Réalité: 5 channels
 Documentaire: 5 channels
@@ -64,23 +66,27 @@ Comédie: 4 channels
 Communautaire: 3 channels
 Sport Thématique: 3 channels
 Style de vie/Pratique: 3 channels
-Locale: 3 channels
 Télé réalité: 3 channels
 Outdoor: 3 channels
 Nouveau sur Pluto TV: 3 channels
 Sci-Fi & Action: 3 channels
 Reality: 3 channels
+History & Science: 3 channels
 Découverte: 2 channels
+Locale: 2 channels
 Classic;Comedy: 2 channels
 General;Public: 2 channels
 Anime & Gaming, Kids & Family: 2 channels
+True Crime: 2 channels
+Drama TV: 2 channels
+Hit TV, True Crime: 2 channels
 Educatif: 1 channels
-Comedie: 1 channels
 Réréalité: 1 channels
+Comedie: 1 channels
 Film: 1 channels
 Affaires Publiques: 1 channels
-Cuisine: 1 channels
 Thématique: 1 channels
+Cuisine: 1 channels
 Quebec TV: 1 channels
 Sport: 1 channels
 Etrangère: 1 channels
@@ -97,18 +103,19 @@ Comedy;Series: 1 channels
 Relax: 1 channels
 Weather: 1 channels
 Hit TV: 1 channels
-True Crime: 1 channels
+Hit TV, Game Shows: 1 channels
+Drama TV, Movies: 1 channels
+International: 1 channels
 
 VALIDATION FAILURE BREAKDOWN
 ----------------------------
 HTTP 400 Errors: 8 channels
-HTTP 404 Errors: 123 channels
-HTTP 429 Errors: 24 channels
+HTTP 404 Errors: 124 channels
 HTTP 500 Errors: 1 channels
 HTTP 502 Errors: 1 channels
 HTTP 503 Errors: 8 channels
 HTTP 504 Errors: 4 channels
-Inactive: 44 channels
+Inactive: 43 channels
 Invalid Content: 16 channels
 
 SKIPPED URLS (Invalid, Non-HTTP, or Duplicate)
