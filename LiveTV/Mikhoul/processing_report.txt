@@ -1,122 +1,102 @@
 M3U Collector Processing Report
 Country: Mikhoul
-Generated: 2026-12-25 23:36:30
+Generated: 2026-12-26 23:02:08
 ============================================================
 
 PROCESSING STATISTICS
 -------------------------
-Total Lines Processed: 3037
-Total Channels Found: 1218
+Total Lines Processed: 2369
+Total Channels Found: 894
 Parsing Errors: 0
-Urls Validated: 985
-Active Urls: 740
-Geo Blocked Urls: 136
-Validation Time: 176.38539934158325
-Inactive By Error: {'http_404': 127, 'http_400': 7, 'inactive': 44, 'invalid_content': 16, 'http_502': 1, 'http_503': 8, 'http_504': 2, 'http_500': 1, 'http_429': 39}
-Total Processing Time: 184.37169241905212
-Final Channel Count: 740
+Urls Validated: 811
+Active Urls: 580
+Geo Blocked Urls: 117
+Validation Time: 103.8131377696991
+Inactive By Error: {'http_404': 168, 'http_400': 4, 'inactive': 21, 'http_502': 1, 'http_503': 8, 'invalid_content': 1, 'http_504': 1, 'http_429': 27}
+Total Processing Time: 114.46627736091614
+Final Channel Count: 580
 Source Urls Processed: 8
-Total Skipped Urls: 110
+Total Skipped Urls: 107
 
 CHANNEL DISTRIBUTION
 --------------------
-Uncategorized: 76 channels
+Uncategorized: 113 channels
 Music: 53 channels
-Cinéma: 49 channels
-Sports: 48 channels
+Sports: 40 channels
 General: 38 channels
 Généraliste: 30 channels
-Divertissement: 25 channels
-Kids: 24 channels
+Kids: 27 channels
 Series: 21 channels
 News: 21 channels
-Actualités: 20 channels
-Séries TV: 19 channels
-Musique: 15 channels
-TNT: 14 channels
-100% Français: 13 channels
-Documentaires: 12 channels
-Animation: 12 channels
-Sport Multiplex: 11 channels
-Jeunesse: 10 channels
-Régionale: 10 channels
-À Binge-Watch: 10 channels
+100% Français: 17 channels
+Animation: 15 channels
+À Binge-Watch: 14 channels
+Cinéma: 14 channels
+Movies: 11 channels
+Crime & Mystère: 10 channels
 Kids & Family: 10 channels
-Documentary: 9 channels
 Lifestyle: 9 channels
-Séries et Divertissements: 8 channels
-Crime: 8 channels
-Movies: 8 channels
+Divertissement: 9 channels
+Séries Policières: 9 channels
+Classic TV: 9 channels
+Actualités: 8 channels
+Documentary: 8 channels
+Comedy: 7 channels
 Animation;Comedy: 7 channels
-Séries Policières: 7 channels
-Crime & Mystère: 7 channels
-Classic TV: 7 channels
-Nature & Travel: 7 channels
 Movies;Series: 6 channels
-Comedy: 6 channels
 Classic: 6 channels
-Daytime TV: 6 channels
-Voyages et Gastronomie: 5 channels
-TV Réalité: 5 channels
-Documentaire: 5 channels
-Informations Françaises: 4 channels
-Anime: 4 channels
+TV Réalité: 6 channels
+Documentaire: 6 channels
+Nouveau sur Pluto TV: 5 channels
 Sports & Auto: 4 channels
 Comédie: 4 channels
 Communautaire: 3 channels
-Sport Thématique: 3 channels
-Style de vie/Pratique: 3 channels
-Télé réalité: 3 channels
 Classic;Movies: 3 channels
-Nouveau sur Pluto TV: 3 channels
-Reality: 3 channels
-History & Science: 3 channels
-Découverte: 2 channels
-Locale: 2 channels
-Classic;Comedy: 2 channels
+Sci-Fi & Action: 3 channels
 Outdoor: 2 channels
+Classic;Comedy: 2 channels
 General;Public: 2 channels
+Emissions cultes: 2 channels
+Musique: 2 channels
 Anime & Gaming, Kids & Family: 2 channels
-True Crime: 2 channels
-Hit TV, True Crime: 2 channels
-Drama TV: 2 channels
 Educatif: 1 channels
 Réréalité: 1 channels
-Comedie: 1 channels
 Film: 1 channels
+Comedie: 1 channels
 Affaires Publiques: 1 channels
 Cuisine: 1 channels
 Thématique: 1 channels
 Quebec TV: 1 channels
-Etrangère: 1 channels
-Sport: 1 channels
 Education;Kids: 1 channels
-Legislative: 1 channels
 Animation;Kids: 1 channels
+Legislative: 1 channels
 Auto: 1 channels
+Outdoor;Sports: 1 channels
 Comedy;Movies: 1 channels
 Documentary;Series: 1 channels
-Outdoor;Sports: 1 channels
-Shop: 1 channels
-Weather: 1 channels
-Relax: 1 channels
 Comedy;Series: 1 channels
-Hit TV: 1 channels
-Hit TV, Game Shows: 1 channels
-Drama TV, Movies: 1 channels
+Shop: 1 channels
+Relax: 1 channels
+Weather: 1 channels
+True Crime: 1 channels
 International: 1 channels
+History & Science: 1 channels
+
+FAILED URLS
+-----------
+URL: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
+Error: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
 
 VALIDATION FAILURE BREAKDOWN
 ----------------------------
-HTTP 400 Errors: 7 channels
-HTTP 404 Errors: 127 channels
-HTTP 429 Errors: 39 channels
-HTTP 500 Errors: 1 channels
+HTTP 400 Errors: 4 channels
+HTTP 404 Errors: 168 channels
+HTTP 429 Errors: 27 channels
 HTTP 502 Errors: 1 channels
 HTTP 503 Errors: 8 channels
-HTTP 504 Errors: 2 channels
-Inactive: 44 channels
-Invalid Content: 16 channels
+HTTP 504 Errors: 1 channels
+Inactive: 21 channels
+Invalid Content: 1 channels
 
 SKIPPED URLS (Invalid, Non-HTTP, or Duplicate)
 ---------------------------------------------
@@ -230,11 +210,6 @@ URL: https://rcavlive.akamaized.net/hls/live/704026/canrdi/master.m3u8 (Reason: 
 URL: https://tvalive.akamaized.net/hls/live/2014213/tvan01/tvan01.m3u8 (Reason: Duplicate)
 URL: https://hls.savoir.media/live/stream.m3u8 (Reason: Duplicate)
 URL: https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8 (Reason: Duplicate)
-
---- From Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u (3 skipped) ---
-URL: https://amg02393-awpg-amg02393c2-rakuten-uk-2464.playouts.now.amagi.tv/playlist/amg02393-awpg-lemeilleurdarthur-rakutenuk/playlist.m3u8 (Reason: Duplicate)
-URL: https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8 (Reason: Duplicate)
-URL: https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8 (Reason: Duplicate)
 
 
 CONFIGURATION
