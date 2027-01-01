@@ -1,20 +1,20 @@
 M3U Collector Processing Report
 Country: Mikhoul
-Generated: 2026-12-31 00:41:08
+Generated: 2027-01-01 00:57:23
 ============================================================
 
 PROCESSING STATISTICS
 -------------------------
-Total Lines Processed: 3023
-Total Channels Found: 1210
+Total Lines Processed: 3005
+Total Channels Found: 1202
 Parsing Errors: 0
-Urls Validated: 978
-Active Urls: 309
-Geo Blocked Urls: 83
-Validation Time: 111.58632349967957
-Inactive By Error: {'http_429': 534, 'http_404': 60, 'http_400': 7, 'inactive': 40, 'invalid_content': 16, 'http_504': 2, 'http_503': 8, 'http_502': 1, 'http_500': 1}
-Total Processing Time: 119.46716904640198
-Final Channel Count: 309
+Urls Validated: 972
+Active Urls: 313
+Geo Blocked Urls: 88
+Validation Time: 108.67032265663147
+Inactive By Error: {'http_429': 525, 'http_404': 58, 'http_400': 7, 'inactive': 41, 'invalid_content': 16, 'http_504': 2, 'http_503': 8, 'http_502': 1, 'http_500': 1}
+Total Processing Time: 115.99033117294312
+Final Channel Count: 313
 Source Urls Processed: 8
 Total Skipped Urls: 110
 
@@ -45,6 +45,9 @@ Kids: 2 channels
 Outdoor: 2 channels
 Classic;Movies: 2 channels
 General;Public: 2 channels
+Anime & Gaming, Kids & Family: 2 channels
+True Crime: 2 channels
+Daytime TV: 2 channels
 Educatif: 1 channels
 Réréalité: 1 channels
 Comedie: 1 channels
@@ -59,25 +62,23 @@ Movies: 1 channels
 Animation: 1 channels
 Movies;Series: 1 channels
 Education;Kids: 1 channels
-Animation;Kids: 1 channels
 Legislative: 1 channels
-Outdoor;Sports: 1 channels
-Documentary;Series: 1 channels
-Animation;Comedy: 1 channels
-Relax: 1 channels
+Animation;Kids: 1 channels
 Shop: 1 channels
-TV Réalité: 1 channels
+Relax: 1 channels
+Outdoor;Sports: 1 channels
+Hit TV: 1 channels
 
 VALIDATION FAILURE BREAKDOWN
 ----------------------------
 HTTP 400 Errors: 7 channels
-HTTP 404 Errors: 60 channels
-HTTP 429 Errors: 534 channels
+HTTP 404 Errors: 58 channels
+HTTP 429 Errors: 525 channels
 HTTP 500 Errors: 1 channels
 HTTP 502 Errors: 1 channels
 HTTP 503 Errors: 8 channels
 HTTP 504 Errors: 2 channels
-Inactive: 40 channels
+Inactive: 41 channels
 Invalid Content: 16 channels
 
 SKIPPED URLS (Invalid, Non-HTTP, or Duplicate)
