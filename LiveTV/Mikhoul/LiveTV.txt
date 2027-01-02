@@ -1,19 +1,19 @@
 Live TV Channel List for Mikhoul
-Generated: 2027-01-01 00:57:23
-Total Channels: 313
-Total Groups: 48
+Generated: 2027-01-02 00:58:05
+Total Channels: 310
+Total Groups: 46
 ================================================================================
 
 GROUP: Actualités (19 channels)
 ------------------------------------------------------------
-  1. ICI RDI (Adaptative) [Geo-blocked]
-     URL: https://rcavlive.akamaized.net/hls/live/704026/canrdi/master.m3u8
-     Logo: https://i.imgur.com/Bb1ZiR6.jpg
+  1. CBMT-DT - CBC Montreal (720p) [Geo-blocked]
+     URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042761/CBCRCLINEAR_TOR_7/master5.m3u8
+     Logo: https://i.imgur.com/AeVRfbB.png
      Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
      Status: geo_blocked
 
-  2. ICI RDI (Audio) [Geo-blocked]
-     URL: https://rcavlive.akamaized.net/hls/live/704026/canrdi/master_dv.m3u8
+  2. ICI RDI (Adaptative) [Geo-blocked]
+     URL: https://rcavlive.akamaized.net/hls/live/704026/canrdi/master.m3u8
      Logo: https://i.imgur.com/Bb1ZiR6.jpg
      Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
      Status: geo_blocked
@@ -25,27 +25,27 @@ GROUP: Actualités (19 channels)
      Language: en
      Status: active
 
-  4. LCN (720p) [Geo-blocked]
-     URL: https://tvalive.akamaized.net/hls/live/2014213/tvan01/tvan01.m3u8
-     Logo: https://i.imgur.com/6cESMfj.png
+  4. ICI RDI (Audio) [Geo-blocked]
+     URL: https://rcavlive.akamaized.net/hls/live/704026/canrdi/master_dv.m3u8
+     Logo: https://i.imgur.com/Bb1ZiR6.jpg
      Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
      Status: geo_blocked
 
-  5. LCN (Audio) [Geo-blocked]
-     URL: https://tvalive.akamaized.net/hls/live/2014213/tvan01/audio_0_eng.m3u8
-     Logo: https://i.imgur.com/6cESMfj.png
-     Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
-     Status: geo_blocked
-
-  6. ICI RDI (Adaptative) (OPT-2)
+  5. ICI RDI (Adaptative) (OPT-2)
      URL: https://rcavlive.akamaized.net/hls/live/704025/xcanrdi/master.m3u8
      Logo: https://i.imgur.com/Bb1ZiR6.jpg
      Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
      Status: active
 
-  7. CBMT-DT - CBC Montreal (720p) [Geo-blocked]
-     URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042761/CBCRCLINEAR_TOR_7/master5.m3u8
-     Logo: https://i.imgur.com/AeVRfbB.png
+  6. LCN (Audio) [Geo-blocked]
+     URL: https://tvalive.akamaized.net/hls/live/2014213/tvan01/audio_0_eng.m3u8
+     Logo: https://i.imgur.com/6cESMfj.png
+     Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
+     Status: geo_blocked
+
+  7. LCN (720p) [Geo-blocked]
+     URL: https://tvalive.akamaized.net/hls/live/2014213/tvan01/tvan01.m3u8
+     Logo: https://i.imgur.com/6cESMfj.png
      Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
      Status: geo_blocked
 
@@ -56,74 +56,74 @@ GROUP: Actualités (19 channels)
      Language: en
      Status: active
 
-  9. Euronews EN DIRECT
+  9. BFM Business
+     URL: https://d3k1hz1izayob5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-i85f6w1ktzvb3/BFM_Buisness_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=x&ads.app_name=x&ads.cdn=cf&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBD4100006OC&ads.ssai_vendor=SSSLIVE&pb_type=pb-i85f6w1ktzvb3_cloudfront_mediatailor
+     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4100006OC_20241015T040218SQUARE.png
+     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
+     Status: active
+
+ 10. BFM TV
+     URL: https://pb-qm79xl5hssb6a.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-qm79xl5hssb6a/BFMTV_FR.m3u8?ads.ads_cdn=ak&ads.app_domain=x&ads.app_name=x&ads.cdn=ak&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBD410000783&ads.ssai_vendor=SSSLIVE&pb_type=pb-qm79xl5hssb6a_akamai_mediatailor
+     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD410000783_20251209T004432SQUARE.png
+     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
+     Language: en
+     Status: active
+
+ 11. Al Jazeera [Geo-blocked]
+     URL: https://pb-8habnmkpu3a1u.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-8habnmkpu3a1u/AlJazeera_GB.m3u8?ads.ads_cdn=ak&ads.app_domain=x&ads.app_name=x&ads.cdn=ak&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FR23000013B&ads.ssai_vendor=SSSLIVE&pb_type=pb-8habnmkpu3a1u_akamai_mediatailor
+     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR23000013B_20251118T015405SQUARE.png
+     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
+     Status: geo_blocked
+
+ 12. Euronews EN DIRECT
      URL: https://euronews-live-fra-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6564-restreaming/bitok/eyJzdGlkIjoiNzM3YjA1ZTktNmVlZi00ZTAzLWFjZTQtZWYzODM4OGFjNjQwIiwibWt0IjoiZnIiLCJjaCI6NjU2NCwicHRmIjoxfQ==/live/eds/euronews-fr/26032/euronews-fr.m3u8?ads.app_bundle=G15147002586&ads.app_name=x&ads.app_store_url=x&ads.content_livestream=1&ads.device_lmt=0&ads.did=test&ads.gdpr_consent=x&ads.ifa_type=tifa&ads.inv_partner_domain=rakuten.tv&ads.market=fr&ads.platform=samsung_tvplus&ads.pod_type=playerpage_midroll&ads.privacy_values=x&ads.rating=12&ads.rtv_channel_name=euronews-live-fra_fr&ads.rtv_content_id=6564&ads.rtv_language=fr&channel_id=6564&publishing_platform_id=1&tenant_identifier=rtv
      Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600004SS_20250415T020856SQUARE.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Language: en
      Status: active
 
- 10. Reuters
-     URL: https://amg00453-reuters-amg00453c1-samsung-fr-2112.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-samsungfr/playlist.m3u8?ads.did=test&ads.dnt=0&ads.app_domain=x&ads.app_name=x&ads.tc_string=x&ads.coppa=0
-     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD490000195_20241015T042818SQUARE.png
-     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
-     Status: active
-
- 11. Bloomberg TV+
-     URL: https://995e2d68.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9CbG9vbWJlcmdUVkZyYW5jZV9ITFM/playlist.m3u8?ads.wurl_channel=2029&ads.wurl_name=BloombergTVFrance&ads.coppa=0&ads.psid=test&ads.targetopt=0&ads.app_domain=x&ads.app_name=x&ads.consent=x&ads.privacy_values=x
-     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1400004VF_20250603T004911SQUARE.png
-     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
-     Language: en
-     Status: active
-
- 12. Al Jazeera [Geo-blocked]
-     URL: https://pb-8habnmkpu3a1u.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-8habnmkpu3a1u/AlJazeera_GB.m3u8?ads.ads_cdn=ak&ads.app_domain=x&ads.app_name=x&ads.cdn=ak&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FR23000013B&ads.ssai_vendor=SSSLIVE&pb_type=pb-8habnmkpu3a1u_akamai_mediatailor
-     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR23000013B_20251118T015405SQUARE.png
-     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
-     Status: geo_blocked
-
- 13. Sky News International
-     URL: https://dqco14bu26p3z.cloudfront.net/30505/88818604/hls/master.m3u8?ads.xumo_channelId=88818604&ads.xumo_streamId=88818604&ads.caid=SkyNewsAmericas&ads.csid=samsungtvplus_fr_skynewsamericas_ssai&ads.sfid=&ads.afid=SkyNewsAmericas&ads.xumo_platform=samsung&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=&ads._fw_did=test&ads._fw_content_category=IAB12&ads._fw_content_genre=News&ads._fw_content_language=en&ads._fw_content_rating=tv-PG&ads._fw_deviceMake=samsung&ads._fw_gdpr=&ads._fw_gdpr_consent=x&ads._fw_h_x_country=FR&ads.appVersion=&ads.appName=x&ads.xumo_contentId=&ads.xumo_contentName=&ads.xumo_providerId=0&ads.xumo_providerName=0&ads.xumo_adsystem=mediatailor&ads.xumo_channelName=&ads.tpcl=MIDROLL&ads._fw_app_store_url=x
-     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3400002VW_20250624T020534SQUARE.png
-     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
-     Language: en
-     Status: active
-
- 14. BFM Business
-     URL: https://d3k1hz1izayob5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-i85f6w1ktzvb3/BFM_Buisness_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=x&ads.app_name=x&ads.cdn=cf&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBD4100006OC&ads.ssai_vendor=SSSLIVE&pb_type=pb-i85f6w1ktzvb3_cloudfront_mediatailor
-     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4100006OC_20241015T040218SQUARE.png
-     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
-     Status: active
-
- 15. BFM TV
-     URL: https://dz734cj5diabs.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-qm79xl5hssb6a/BFMTV_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=x&ads.app_name=x&ads.cdn=cf&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBD410000783&ads.ssai_vendor=SSSLIVE&pb_type=pb-qm79xl5hssb6a_cloudfront_mediatailor
-     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD410000783_20251209T004432SQUARE.png
-     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
-     Language: en
-     Status: active
-
- 16. BFM 2
-     URL: https://doqummfqb4smz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-qm8ret4yib2ue/BFM2_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=x&ads.app_name=x&ads.cdn=cf&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FR1400003Y0&ads.ssai_vendor=SSSLIVE&pb_type=pb-qm8ret4yib2ue_cloudfront_mediatailor
-     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1400003Y0_20241015T040216SQUARE.png
-     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
-     Status: active
-
- 17. TV5 Monde Info
+ 13. TV5 Monde Info
      URL: https://pb-a5i9zgtazdx32.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-a5i9zgtazdx32/tvfm.m3u8?ads.ads_cdn=ak&ads.app_domain=x&ads.app_name=x&ads.cdn=ak&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FR1800005X0&ads.ssai_vendor=SSSLIVE&pb_type=pb-a5i9zgtazdx32_akamai_mediatailor
      Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1800005X0_20251013T054015SQUARE.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Language: en
      Status: active
 
- 18. RMC TALK INFO
+ 14. Reuters
+     URL: https://amg00453-reuters-amg00453c1-samsung-fr-2112.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-samsungfr/playlist.m3u8?ads.did=test&ads.dnt=0&ads.app_domain=x&ads.app_name=x&ads.tc_string=x&ads.coppa=0
+     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD490000195_20241015T042818SQUARE.png
+     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
+     Status: active
+
+ 15. Bloomberg TV+
+     URL: https://995e2d68.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9CbG9vbWJlcmdUVkZyYW5jZV9ITFM/playlist.m3u8?ads.wurl_channel=2029&ads.wurl_name=BloombergTVFrance&ads.coppa=0&ads.psid=test&ads.targetopt=0&ads.app_domain=x&ads.app_name=x&ads.consent=x&ads.privacy_values=x
+     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1400004VF_20250603T004911SQUARE.png
+     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
+     Language: en
+     Status: active
+
+ 16. Sky News International
+     URL: https://dqco14bu26p3z.cloudfront.net/30505/88818604/hls/master.m3u8?ads.xumo_channelId=88818604&ads.xumo_streamId=88818604&ads.caid=SkyNewsAmericas&ads.csid=samsungtvplus_fr_skynewsamericas_ssai&ads.sfid=&ads.afid=SkyNewsAmericas&ads.xumo_platform=samsung&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=&ads._fw_did=test&ads._fw_content_category=IAB12&ads._fw_content_genre=News&ads._fw_content_language=en&ads._fw_content_rating=tv-PG&ads._fw_deviceMake=samsung&ads._fw_gdpr=&ads._fw_gdpr_consent=x&ads._fw_h_x_country=FR&ads.appVersion=&ads.appName=x&ads.xumo_contentId=&ads.xumo_contentName=&ads.xumo_providerId=0&ads.xumo_providerName=0&ads.xumo_adsystem=mediatailor&ads.xumo_channelName=&ads.tpcl=MIDROLL&ads._fw_app_store_url=x
+     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3400002VW_20250624T020534SQUARE.png
+     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
+     Language: en
+     Status: active
+
+ 17. RMC TALK INFO
      URL: https://d18ee33zhgsdbo.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-vqhna4jcmktbs/RMC_TALK_INFO_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=x&ads.app_name=x&ads.cdn=cf&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FR300005WY&ads.ssai_vendor=SSSLIVE&pb_type=pb-vqhna4jcmktbs_cloudfront_mediatailor
      Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR300005WY_20241015T042807SQUARE.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
- 19. Tech & Co
+ 18. Tech & Co
      URL: https://pb-ymrssnfjphw19.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ymrssnfjphw19/Tech_and_Co_FR.m3u8?ads.ads_cdn=ak&ads.app_domain=x&ads.app_name=x&ads.cdn=ak&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBD4100010ZZ&ads.ssai_vendor=SSSLIVE&pb_type=pb-ymrssnfjphw19_akamai_mediatailor
      Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4100010ZZ_20241015T042850SQUARE.png
+     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
+     Status: active
+
+ 19. BFM 2
+     URL: https://pb-qm8ret4yib2ue.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-qm8ret4yib2ue/BFM2_FR.m3u8?ads.ads_cdn=ak&ads.app_domain=x&ads.app_name=x&ads.cdn=ak&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FR1400003Y0&ads.ssai_vendor=SSSLIVE&pb_type=pb-qm8ret4yib2ue_akamai_mediatailor
+     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1400003Y0_20241015T040216SQUARE.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
@@ -170,17 +170,17 @@ GROUP: Anime & Gaming, Kids & Family (2 channels)
      Status: geo_blocked
 
 
-GROUP: Cinéma (19 channels)
+GROUP: Cinéma (22 channels)
 ------------------------------------------------------------
-  1. LG 1
-     URL: https://stream.ads.ottera.tv/playlist.m3u8?network_id=12782
-     Logo: https://lge-static.ottera.tv/prod/lge/linear_channel/logo/1600x400/lg1_800x200_white_5.png
+  1. LG 1:FILM
+     URL: https://stream.ads.ottera.tv/playlist.m3u8?network_id=13954
+     Logo: https://lge-static.ottera.tv/prod/lge/linear_channel/logo/1600x400/lg1film_epg_white_2.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
-  2. LG 1:FILM
-     URL: https://stream.ads.ottera.tv/playlist.m3u8?network_id=13954
-     Logo: https://lge-static.ottera.tv/prod/lge/linear_channel/logo/1600x400/lg1film_epg_white_2.png
+  2. LG 1
+     URL: https://stream.ads.ottera.tv/playlist.m3u8?network_id=12782
+     Logo: https://lge-static.ottera.tv/prod/lge/linear_channel/logo/1600x400/lg1_800x200_white_5.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
@@ -202,9 +202,9 @@ GROUP: Cinéma (19 channels)
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
-  6. SONY ONE HITS ACTION
-     URL: https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8
-     Logo: https://buddytv.netlify.app/img/no-logo.png
+  6. CINE NANAR
+     URL: https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
+     Logo: https://static.wixstatic.com/media/6ba705_4a8e930e0e1e4231b059e29e951d15ad~mv2.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
@@ -214,15 +214,15 @@ GROUP: Cinéma (19 channels)
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
-  8. SCREAM'IN
-     URL: https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8
+  8. SONY ONE HITS ACTION
+     URL: https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
-  9. CINE NANAR
-     URL: https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
-     Logo: https://static.wixstatic.com/media/6ba705_4a8e930e0e1e4231b059e29e951d15ad~mv2.png
+  9. SCREAM'IN
+     URL: https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8
+     Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
@@ -238,24 +238,24 @@ GROUP: Cinéma (19 channels)
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
- 12. Brefcinema
-     URL: https://c3776ebb1c7742cb9c0191b41b8b2432.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/Samsung-fr_Brefcinema/playlist.m3u8?ads.wurl_channel=981&ads.wurl_name=Brefcinema&ads.coppa=0&ads.psid=test&ads.targetopt=0&ads.app_domain=x&ads.app_name=x&ads.consent=x&ads.privacy_values=x
-     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBA1000009KO_20241106T142654SQUARE.png
-     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
-     Status: active
-
- 13. Top Films - Rakuten TV
+ 12. Top Films - Rakuten TV
      URL: https://top-movies-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-5986-playout/master.m3u8?ads.app_bundle=G15147002586&ads.app_name=x&ads.app_store_url=x&ads.content_livestream=0&ads.device_lmt=0&ads.did=test&ads.gdpr_consent=x&ads.ifa_type=tifa&ads.inv_partner_domain=rakuten.tv&ads.market=fr&ads.platform=samsung_tvplus&ads.pod_type=playerpage_midroll&ads.privacy_values=x&ads.rtv_channel_name=top-movies-rakuten-tv_fr&ads.rtv_content_id=5986&ads.rtv_language=fr&channel_id=5986&publishing_platform_id=1&tenant_identifier=rtv
      Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600007CB_20250415T020909SQUARE.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Language: en
      Status: active
 
- 14. Famille - Rakuten TV
+ 13. Famille - Rakuten TV
      URL: https://family-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6206-playout/master.m3u8?ads.app_bundle=G15147002586&ads.app_name=x&ads.app_store_url=x&ads.content_livestream=0&ads.device_lmt=0&ads.did=test&ads.gdpr_consent=x&ads.ifa_type=tifa&ads.inv_partner_domain=rakuten.tv&ads.market=fr&ads.platform=samsung_tvplus&ads.pod_type=playerpage_midroll&ads.privacy_values=x&ads.rtv_channel_name=family-rakuten-tv_fr&ads.rtv_content_id=6206&ads.rtv_language=fr&channel_id=6206&publishing_platform_id=1&tenant_identifier=rtv
      Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600001PI_20251230T031018SQUARE.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Language: en
+     Status: active
+
+ 14. Brefcinema
+     URL: https://c3776ebb1c7742cb9c0191b41b8b2432.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/Samsung-fr_Brefcinema/playlist.m3u8?ads.wurl_channel=981&ads.wurl_name=Brefcinema&ads.coppa=0&ads.psid=test&ads.targetopt=0&ads.app_domain=x&ads.app_name=x&ads.consent=x&ads.privacy_values=x
+     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBA1000009KO_20241106T142654SQUARE.png
+     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
  15. 100% Cinema
@@ -270,9 +270,9 @@ GROUP: Cinéma (19 channels)
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
- 17. MyTime Movie Network
-     URL: https://samsunguk-appletree-mytimefrance-samsungfr-69xit.amagi.tv/playlist/samsunguk-appletree-mytimefrance-samsungfr/playlist.m3u8?ads.did=test&ads.dnt=0&ads.app_domain=x&ads.app_name=x&ads.tc_string=x&ads.coppa=0
-     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBA2200010VN_20260127T040227SQUARE.png
+ 17. Ciné Nanar
+     URL: https://pb-lq736ihionrbw.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-lq736ihionrbw/Cinenanar_FR.m3u8?ads.ads_cdn=ak&ads.app_domain=x&ads.app_name=x&ads.cdn=ak&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBB39000020C&ads.ssai_vendor=SSSLIVE&pb_type=pb-lq736ihionrbw_akamai_mediatailor
+     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBB39000020C_20250902T003655SQUARE.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
@@ -282,23 +282,43 @@ GROUP: Cinéma (19 channels)
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: geo_blocked
 
- 19. Ciné Nanar
-     URL: https://d2rnyk683pwxgj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-lq736ihionrbw/Cinenanar_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=x&ads.app_name=x&ads.cdn=cf&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBB39000020C&ads.ssai_vendor=SSSLIVE&pb_type=pb-lq736ihionrbw_cloudfront_mediatailor
-     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBB39000020C_20250902T003655SQUARE.png
+ 19. Films Romantiques - Rakuten TV
+     URL: https://romance-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6195-playout/master.m3u8?ads.app_bundle=G15147002586&ads.app_name=x&ads.app_store_url=x&ads.content_livestream=0&ads.device_lmt=0&ads.did=test&ads.gdpr_consent=x&ads.ifa_type=tifa&ads.inv_partner_domain=rakuten.tv&ads.market=fr&ads.platform=samsung_tvplus&ads.pod_type=playerpage_midroll&ads.privacy_values=x&ads.rtv_channel_name=romance-rakuten-tv_fr&ads.rtv_content_id=6195&ads.rtv_language=fr&channel_id=6195&publishing_platform_id=1&tenant_identifier=rtv
+     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600003OZ_20250121T012912SQUARE.png
+     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
+     Language: en
+     Status: active
+
+ 20. Trailers
+     URL: https://amg01821-lovetvchannels-lovemagazinefr-samsungfr-3s8nt.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazinefr-samsungfr/playlist.m3u8?ads.did=test&ads.dnt=0&ads.app_domain=x&ads.app_name=x&ads.tc_string=x&ads.coppa=0
+     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC9000041F_20250715T004338SQUARE.png
+     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
+     Status: active
+
+ 21. Pluto TV Ciné
+     URL: https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/v2/stitch/embed/hls/channel/5ff5eb810e2996000768c0e2/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=0&deviceId=test&advertisingId=test&us_privacy=x&samsung_app_domain=x&samsung_app_name=x&profileLimit=&profileFloor=&embedPartner=samsung-tvplus&masterJWTPassthrough=1&authToken=eyJhbGciOiJIUzI1NiIsImtpZCI6ImQwYTFlN2JiLWU2YTMtNDYxZi05MDgxLTMxMzExOWVmY2U3ZSIsInR5cCI6IkpXVCJ9.eyJwYXJ0bmVyIjoic2Ftc3VuZ3R2cGx1cyIsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckZpbGxlck92ZXJyaWRlIjp7InZhbHVlIjoic2Ftc3VuZ3R2In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiZGlzYWJsZWQifSwic3RpdGNoZXJIbHNOZ1ZsbCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJQYXJ0bmVyU2hvd1NsYXRlIjp7ImVuYWJsZWQiOnRydWV9fSwiaXNzIjoic2VydmljZS1wYXJ0bmVyLWF1dGgucGx1dG8udHYiLCJzdWIiOiJwcmk6djE6cGx1dG86ZGV2aWNlczpjMkZ0YzNWdVozUjJjR3gxY3c9PSIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTg4ODkzMTUsImlhdCI6MTc5ODgwMjkxNSwianRpIjoiZTRlODZkNTAtYTQzMy00MGQ5LWE1YzMtMzE3NmQ1ODY0MzYwIn0.gMflV5CglKjBKwivPjpkh3CCECIIe1hTdIVJ_DxcSjM&gdprConsent=x&gdpr=1
+     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRAJ3800002W5_20241015T042543SQUARE.png
+     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
+     Language: en
+     Status: active
+
+ 22. Allociné
+     URL: https://pb-man0mfzo34iwv.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-man0mfzo34iwv/allo.m3u8?ads.ads_cdn=ak&ads.app_domain=x&ads.app_name=x&ads.cdn=ak&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBD3900001QP&ads.ssai_vendor=SSSLIVE&pb_type=pb-man0mfzo34iwv_akamai_mediatailor
+     Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD3900001QP_20241015T040203SQUARE.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
 
 GROUP: Classic;Movies (2 channels)
 ------------------------------------------------------------
-  1. TCM (720p) [Geo-blocked]
-     URL: https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
+  1. TCM West (720p) [Geo-blocked]
+     URL: https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
      Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
-  2. TCM West (720p) [Geo-blocked]
-     URL: https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
+  2. TCM (720p) [Geo-blocked]
+     URL: https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
      Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
@@ -315,8 +335,8 @@ GROUP: Comedie (1 channels)
 
 GROUP: Communautaire (3 channels)
 ------------------------------------------------------------
-  1. Csur la télé ch 1 - Vaudreuil-Dorion (1080p) [Geo-blocked]
-     URL: https://stream.castr.com/655a9019e6c4692b56396b6d/live_f88ae0808c9911ee9d20297cbe04ce6d/index.fmp4.m3u8|Referer=https://player.castr.com/
+  1. Csur la télé ch 2 - Vaudreuil-Dorion  (1080p) [Geo-blocked]
+     URL: https://stream.castr.com/655a9019e6c4692b56396b6d/live_ee53b1d08d9511ee89c1a3cd362d5ce1/index.fmp4.m3u8|Referer=https://player.castr.com/
      Logo: https://i.imgur.com/5Pq17aU.jpg
      Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
      Language: fr
@@ -329,8 +349,8 @@ GROUP: Communautaire (3 channels)
      Language: en
      Status: geo_blocked
 
-  3. Csur la télé ch 2 - Vaudreuil-Dorion  (1080p) [Geo-blocked]
-     URL: https://stream.castr.com/655a9019e6c4692b56396b6d/live_ee53b1d08d9511ee89c1a3cd362d5ce1/index.fmp4.m3u8|Referer=https://player.castr.com/
+  3. Csur la télé ch 1 - Vaudreuil-Dorion (1080p) [Geo-blocked]
+     URL: https://stream.castr.com/655a9019e6c4692b56396b6d/live_f88ae0808c9911ee9d20297cbe04ce6d/index.fmp4.m3u8|Referer=https://player.castr.com/
      Logo: https://i.imgur.com/5Pq17aU.jpg
      Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
      Language: fr
@@ -346,22 +366,7 @@ GROUP: Cuisine (1 channels)
      Status: geo_blocked
 
 
-GROUP: Daytime TV (2 channels)
-------------------------------------------------------------
-  1. Hot Ones
-     URL: https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6582a1316b91be4547aa153c.m3u8?X-Plex-Token=ZpF1sALxaNKabbQEkMiV
-     Logo: https://provider-static.plex.tv/epg/cms/production/5f489abb-a71e-425f-b276-16d6614f6601/FilmRiseHotOnes_Logo_Color.png
-     Source: https://tinyurl.com/Stream2IPTV?region=fr&service=Plex
-     Status: active
-
-  2. Dr. Phil
-     URL: https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-66e4cbef38de9754b6b13e90.m3u8?X-Plex-Token=ZpF1sALxaNKabbQEkMiV
-     Logo: https://provider-static.plex.tv/epg/cms/production/4bb7ff60-6011-4afa-aa7f-70e38e6f4dcf/Plex_BODP_logoWHT_BLUE_1500x1000.png
-     Source: https://tinyurl.com/Stream2IPTV?region=fr&service=Plex
-     Status: active
-
-
-GROUP: Documentary (5 channels)
+GROUP: Documentary (4 channels)
 ------------------------------------------------------------
   1. American Heroes Channel (720p)
      URL: http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
@@ -376,24 +381,17 @@ GROUP: Documentary (5 channels)
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
-  3. Love Nature 4K (2160p) [Geo-blocked]
-     URL: https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
-     Logo: https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png
-     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Quality: 4K
-     Status: active
-
-  4. INWILD (1080p)
+  3. INWILD (1080p)
      URL: https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8
      Logo: https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
-  5. Love Nature HD (1080p)
-     URL: https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
+  4. Love Nature 4K (2160p) [Geo-blocked]
+     URL: https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
      Logo: https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Quality: HD
+     Quality: 4K
      Status: active
 
 
@@ -450,37 +448,37 @@ GROUP: Film (1 channels)
      Status: active
 
 
-GROUP: General (39 channels)
+GROUP: General (38 channels)
 ------------------------------------------------------------
-  1. CBC Television CBCT-DT (720p) [Geo-blocked]
-     URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042756/CBCRCLINEAR_TOR_2/master5.m3u8
-     Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CBCT-DT_2017.svg/960px-CBCT-DT_2017.svg.png
-     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Status: geo_blocked
-
-  2. CBC Television CBAT-DT (720p) [Geo-blocked]
+  1. CBC Television CBAT-DT (720p) [Geo-blocked]
      URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8
      Logo: https://i.imgur.com/xflShTG.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: geo_blocked
 
-  3. CBC Television CBHT-DT (720p) [Geo-blocked]
+  2. CBC Television CBHT-DT (720p) [Geo-blocked]
      URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042758/CBCRCLINEAR_TOR_4/master5.m3u8
      Logo: https://i.imgur.com/jdlYY4t.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: geo_blocked
 
-  4. CBC Television CBET-DT (720p) [Geo-blocked]
-     URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042759/CBCRCLINEAR_TOR_5/master5.m3u8
-     Logo: https://i.imgur.com/NFts1uU.png
+  3. CBC Television CBCT-DT (720p) [Geo-blocked]
+     URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042756/CBCRCLINEAR_TOR_2/master5.m3u8
+     Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CBCT-DT_2017.svg/960px-CBCT-DT_2017.svg.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: geo_blocked
 
-  5. CBC Television CBOT-DT
-     URL: http://204.15.194.229:5004/auto/v5.1
-     Logo: https://i.imgur.com/v3DJUa8.png
+  4. CBC Television CBKT-DT (720p) [Geo-blocked]
+     URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042764/CBCRCLINEAR_TOR_10/master5.m3u8
+     Logo: https://i.imgur.com/PWGVjsg.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Status: active
+     Status: geo_blocked
+
+  5. CBC Television CBLT-DT (720p) [Geo-blocked]
+     URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8
+     Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/CBC_Logo_1992-Present.svg/960px-CBC_Logo_1992-Present.svg.png
+     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
+     Status: geo_blocked
 
   6. Az Star TV (1080p)
      URL: http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
@@ -489,51 +487,51 @@ GROUP: General (39 channels)
      Language: en
      Status: active
 
-  7. CBC Television CBLT-DT (720p) [Geo-blocked]
-     URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8
-     Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/CBC_Logo_1992-Present.svg/960px-CBC_Logo_1992-Present.svg.png
+  7. CBC Television CBOT-DT
+     URL: http://204.15.194.229:5004/auto/v5.1
+     Logo: https://i.imgur.com/v3DJUa8.png
+     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
+     Status: active
+
+  8. CBC Television CBET-DT (720p) [Geo-blocked]
+     URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042759/CBCRCLINEAR_TOR_5/master5.m3u8
+     Logo: https://i.imgur.com/NFts1uU.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: geo_blocked
 
-  8. CBC Television CBKT-DT (720p) [Geo-blocked]
-     URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042764/CBCRCLINEAR_TOR_10/master5.m3u8
-     Logo: https://i.imgur.com/PWGVjsg.png
+  9. CBC Television CFYK-DT (720p) [Geo-blocked]
+     URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042766/CBCRCLINEAR_TOR_12/master5.m3u8
+     Logo: https://i.imgur.com/EHGOQhj.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: geo_blocked
 
-  9. CBC Television CBRT-DT (720p) [Geo-blocked]
-     URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042763/CBCRCLINEAR_TOR_9/master5.m3u8
-     Logo: https://i.imgur.com/ocq1x2B.png
-     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Status: geo_blocked
-
- 10. CBC Television CBWT-DT (720p) [Geo-blocked]
-     URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042767/CBCRCLINEAR_TOR_13/master5.m3u8
-     Logo: https://i.imgur.com/aWNHg5z.png
-     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Status: geo_blocked
-
- 11. CBC Television CBNT-DT (720p) [Geo-blocked]
-     URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8
-     Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/CBNT-DT_2017.svg/960px-CBNT-DT_2017.svg.png
-     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Status: geo_blocked
-
- 12. CBC Television CBUT-DT (720p) [Geo-blocked]
-     URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042768/CBCRCLINEAR_TOR_14/master5.m3u8
-     Logo: https://upload.wikimedia.org/wikipedia/commons/1/1a/CBUT_Logo_%28cleaned_up_ver%29.png
-     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Status: geo_blocked
-
- 13. CBC Television CBXT-DT (720p) [Geo-blocked]
+ 10. CBC Television CBXT-DT (720p) [Geo-blocked]
      URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042765/CBCRCLINEAR_TOR_11/master5.m3u8
      Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/CBC_Logo_1992-Present.svg/960px-CBC_Logo_1992-Present.svg.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: geo_blocked
 
- 14. CBC Television CFYK-DT (720p) [Geo-blocked]
-     URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042766/CBCRCLINEAR_TOR_12/master5.m3u8
-     Logo: https://i.imgur.com/EHGOQhj.png
+ 11. CBC Television CBRT-DT (720p) [Geo-blocked]
+     URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042763/CBCRCLINEAR_TOR_9/master5.m3u8
+     Logo: https://i.imgur.com/ocq1x2B.png
+     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
+     Status: geo_blocked
+
+ 12. CBC Television CBNT-DT (720p) [Geo-blocked]
+     URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8
+     Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/CBNT-DT_2017.svg/960px-CBNT-DT_2017.svg.png
+     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
+     Status: geo_blocked
+
+ 13. CBC Television CBUT-DT (720p) [Geo-blocked]
+     URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042768/CBCRCLINEAR_TOR_14/master5.m3u8
+     Logo: https://upload.wikimedia.org/wikipedia/commons/1/1a/CBUT_Logo_%28cleaned_up_ver%29.png
+     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
+     Status: geo_blocked
+
+ 14. CBC Television CBWT-DT (720p) [Geo-blocked]
+     URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042767/CBCRCLINEAR_TOR_13/master5.m3u8
+     Logo: https://i.imgur.com/aWNHg5z.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: geo_blocked
 
@@ -544,12 +542,12 @@ GROUP: General (39 channels)
      Language: en
      Status: active
 
- 16. Ici Radio-Canada Tele CBAFT-DT [Geo-blocked]
-     URL: https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master.m3u8
-     Logo: https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png
+ 16. Gaunda Punjab TV (720p)
+     URL: http://cdn6.live247stream.com/gaundapunjab/tv/playlist.m3u8
+     Logo: https://i.imgur.com/ArRZRM3.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Language: fr
-     Status: geo_blocked
+     Language: en
+     Status: active
 
  17. Ici Radio-Canada Tele CBFT-DT (1080p) [Geo-blocked]
      URL: https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
@@ -558,30 +556,30 @@ GROUP: General (39 channels)
      Language: fr
      Status: active
 
- 18. Ici Radio-Canada Tele CBKFT-DT [Geo-blocked]
-     URL: https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master.m3u8
-     Logo: https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png
+ 18. GTN Canada (1080i) [Geo-blocked]
+     URL: https://streamer12.vdn.dstreamone.net/carishowtime/showtime/chunks.m3u8
+     Logo: https://i.imgur.com/7bQPJOd.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Language: fr
-     Status: geo_blocked
-
- 19. Gaunda Punjab TV (720p)
-     URL: http://cdn6.live247stream.com/gaundapunjab/tv/playlist.m3u8
-     Logo: https://i.imgur.com/ArRZRM3.png
-     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Language: en
      Status: active
 
- 20. Ici Radio-Canada Tele CBOFT-DT [Geo-blocked]
-     URL: https://rcavlive.akamaized.net/hls/live/664046/cancboft/master.m3u8
-     Logo: https://i.imgur.com/373Y8Py.png
+ 19. Ici Radio-Canada Tele CBLFT-DT [Geo-blocked]
+     URL: https://rcavlive.akamaized.net/hls/live/704022/cancblft/master.m3u8
+     Logo: https://i.imgur.com/1f798e8.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Language: fr
      Status: geo_blocked
 
- 21. Ici Radio-Canada Tele CBLFT-DT [Geo-blocked]
-     URL: https://rcavlive.akamaized.net/hls/live/704022/cancblft/master.m3u8
-     Logo: https://i.imgur.com/1f798e8.png
+ 20. Ici Radio-Canada Tele CBKFT-DT [Geo-blocked]
+     URL: https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master.m3u8
+     Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ICI_Saskatchewan_logo_2018.svg/960px-ICI_Saskatchewan_logo_2018.svg.png
+     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
+     Language: fr
+     Status: geo_blocked
+
+ 21. Ici Radio-Canada Tele CBAFT-DT [Geo-blocked]
+     URL: https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master.m3u8
+     Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/ICI_Acadie_logo_2018.svg/960px-ICI_Acadie_logo_2018.svg.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Language: fr
      Status: geo_blocked
@@ -595,14 +593,14 @@ GROUP: General (39 channels)
 
  23. Ici Radio-Canada Tele CBWFT-DT [Geo-blocked]
      URL: https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8
-     Logo: https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png
+     Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/ICI_Manitoba_logo_2018.svg/960px-ICI_Manitoba_logo_2018.svg.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Language: fr
      Status: geo_blocked
 
- 24. Ici Radio-Canada Tele CBXFT-DT [Geo-blocked]
-     URL: https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8
-     Logo: https://i.imgur.com/xN4Valg.png
+ 24. Ici Radio-Canada Tele CBOFT-DT [Geo-blocked]
+     URL: https://rcavlive.akamaized.net/hls/live/664046/cancboft/master.m3u8
+     Logo: https://i.imgur.com/373Y8Py.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Language: fr
      Status: geo_blocked
@@ -614,9 +612,9 @@ GROUP: General (39 channels)
      Language: fr
      Status: geo_blocked
 
- 26. Ici Radio-Canada Tele CKSH-DT [Geo-blocked]
-     URL: https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8
-     Logo: https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png
+ 26. Ici Radio-Canada Tele CBXFT-DT [Geo-blocked]
+     URL: https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8
+     Logo: https://i.imgur.com/xN4Valg.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Language: fr
      Status: geo_blocked
@@ -628,32 +626,32 @@ GROUP: General (39 channels)
      Language: fr
      Status: geo_blocked
 
- 28. Ici Radio-Canada Tele CKTM-DT [Geo-blocked]
+ 28. Ici Radio-Canada Tele CKSH-DT [Geo-blocked]
+     URL: https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8
+     Logo: https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png
+     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
+     Language: fr
+     Status: geo_blocked
+
+ 29. Ici Radio-Canada Tele CKTM-DT [Geo-blocked]
      URL: https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8
      Logo: https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Language: fr
      Status: geo_blocked
 
- 29. Ici Radio-Canada Tele CKTV-DT [Geo-blocked]
+ 30. Ici Radio-Canada Tele CKTV-DT [Geo-blocked]
      URL: https://rcavlive.akamaized.net/hls/live/704023/cancktv/master.m3u8
      Logo: https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Language: fr
      Status: geo_blocked
 
- 30. DesheBideshe TV
-     URL: https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
-     Logo: https://i.imgur.com/Ek1Ohj6.png
+ 31. Ayaz TV (1080p)
+     URL: https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
+     Logo: https://www.ayaztv.com/storage/assets/site_logo.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Language: en
-     Status: active
-
- 31. GTN Canada (1080i) [Geo-blocked]
-     URL: https://streamer12.vdn.dstreamone.net/carishowtime/showtime/chunks.m3u8
-     Logo: https://i.imgur.com/7bQPJOd.png
-     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Language: fr
      Status: active
 
  32. NACTV
@@ -665,20 +663,19 @@ GROUP: General (39 channels)
 
  33. NTV (Canada) (480p)
      URL: https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8
-     Logo: https://i.imgur.com/KQtQg5y.png
+     Logo: https://upload.wikimedia.org/wikipedia/en/b/bd/CJON-TV.PNG
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
- 34. Prime Asia TV (1080p)
+ 34. NTD TV Canada West
+     URL: https://live.ntdtv.com/cwlive220/playlist.m3u8
+     Logo: https://i.imgur.com/iyFXcDy.png
+     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
+     Status: active
+
+ 35. Prime Asia TV (1080p)
      URL: http://primeasia.selfip.net/Samsung/index.m3u8
      Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Prime_Asia_HD.png
-     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Language: en
-     Status: active
-
- 35. Ayaz TV (1080p)
-     URL: https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
-     Logo: https://www.ayaztv.com/storage/assets/site_logo.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Language: en
      Status: active
@@ -697,13 +694,7 @@ GROUP: General (39 channels)
      Language: en
      Status: geo_blocked
 
- 38. NTD TV Canada West
-     URL: https://live.ntdtv.com/cwlive220/playlist.m3u8
-     Logo: https://i.imgur.com/iyFXcDy.png
-     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Status: active
-
- 39. NTD TV Canada
+ 38. NTD TV Canada
      URL: https://live.ntdtv.com/mllive860/playlist.m3u8
      Logo: https://i.imgur.com/iyFXcDy.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
@@ -752,37 +743,37 @@ GROUP: Généraliste (30 channels)
      Language: fr
      Status: geo_blocked
 
-  4. CKTV-DT - ICI Radio-Canada Télé Saguenay-Lac-St-Jean (Saguenay) (720p) [Geo-blocked]
-     URL: https://rcavlive.akamaized.net/hls/live/704023/cancktv/master_3000.m3u8
-     Logo: https://i.imgur.com/wMQGKoP.png
-     Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
-     Language: fr
-     Status: geo_blocked
-
-  5. CBVT-DT - ICI Radio-Canada Télé Québec (Québec) (720p) [Geo-blocked]
+  4. CBVT-DT - ICI Radio-Canada Télé Québec (Québec) (720p) [Geo-blocked]
      URL: https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master_3000.m3u8
      Logo: https://i.imgur.com/aEmwyn6.png
      Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
      Language: fr
      Status: geo_blocked
 
-  6. CKSH-DT - ICI Radio-Canada Télé Estrie (Sherbrooke) (720p) [Geo-blocked]
+  5. CKTV-DT - ICI Radio-Canada Télé Saguenay-Lac-St-Jean (Saguenay) (720p) [Geo-blocked]
+     URL: https://rcavlive.akamaized.net/hls/live/704023/cancktv/master_3000.m3u8
+     Logo: https://i.imgur.com/wMQGKoP.png
+     Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
+     Language: fr
+     Status: geo_blocked
+
+  6. CKTM-DT - ICI Radio-Canada Télé Mauricie - Centre-du-Québec (Trois-Rivières) (720p) [Geo-blocked]
+     URL: https://rcavlive.akamaized.net/hls/live/704021/cancktm/master_3000.m3u8
+     Logo: https://i.imgur.com/jjnIzML.png
+     Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
+     Language: fr
+     Status: geo_blocked
+
+  7. CKSH-DT - ICI Radio-Canada Télé Estrie (Sherbrooke) (720p) [Geo-blocked]
      URL: https://rcavlive.akamaized.net/hls/live/704016/cancksh/master_3000.m3u8
      Logo: https://i.imgur.com/hen9czq.png
      Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
      Language: fr
      Status: geo_blocked
 
-  7. CBOFT-DT -ICI Radio-Canada Télé Ottawa - Gatineau (Ottawa) (720p) [Geo-blocked]
+  8. CBOFT-DT -ICI Radio-Canada Télé Ottawa - Gatineau (Ottawa) (720p) [Geo-blocked]
      URL: https://rcavlive.akamaized.net/hls/live/664046/cancboft/master_3000.m3u8
      Logo: https://i.imgur.com/PiYf9p0.png
-     Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
-     Language: fr
-     Status: geo_blocked
-
-  8. CKTM-DT - ICI Radio-Canada Télé Mauricie - Centre-du-Québec (Trois-Rivières) (720p) [Geo-blocked]
-     URL: https://rcavlive.akamaized.net/hls/live/704021/cancktm/master_3000.m3u8
-     Logo: https://i.imgur.com/jjnIzML.png
      Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
      Language: fr
      Status: geo_blocked
@@ -801,35 +792,14 @@ GROUP: Généraliste (30 channels)
      Language: fr
      Status: geo_blocked
 
- 11. CBKFT-DT - ICI Radio-Canada Télé Saskatchewan (Regina) (720p) [Geo-blocked]
-     URL: https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master_3000.m3u8
-     Logo: https://i.imgur.com/kE4Kn4u.png
-     Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
-     Language: fr
-     Status: geo_blocked
-
- 12. CBWFT-DT - ICI Radio-Canada Télé Manitoba (Winnipeg) (720p) [Geo-blocked]
+ 11. CBWFT-DT - ICI Radio-Canada Télé Manitoba (Winnipeg) (720p) [Geo-blocked]
      URL: https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master_3000.m3u8
      Logo: https://i.imgur.com/hvBcsBf.png
      Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
      Language: fr
      Status: geo_blocked
 
- 13. CBXFT-DT - ICI Radio-Canada Télé Alberta (Edmonton) (720p) [Geo-blocked]
-     URL: https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master_3000.m3u8
-     Logo: https://i.imgur.com/TUBES44.png
-     Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
-     Language: fr
-     Status: geo_blocked
-
- 14. CBUFT-DT - ICI Radio-Canada Télé Colombie-Britannique - Yukon (Vancouver) (720p) [Geo-blocked]
-     URL: https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master_3000.m3u8
-     Logo: https://i.imgur.com/bfqHfNX.png
-     Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
-     Language: fr
-     Status: geo_blocked
-
- 15. CFHD-DT - ICI TV (720p)
+ 12. CFHD-DT - ICI TV (720p)
      URL: https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
      Logo: https://i.imgur.com/i3xFNPE.png
      Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
@@ -837,36 +807,57 @@ GROUP: Généraliste (30 channels)
      Language: en
      Status: active
 
- 16. ICI Tele Est-Quebec (Rimouski) (720p) [Geo-blocked]
-     URL: https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master_3000.m3u8|X-Forwarded-For=24.37.42.200
-     Logo: https://i.imgur.com/rQyoWsy.png
+ 13. CBKFT-DT - ICI Radio-Canada Télé Saskatchewan (Regina) (720p) [Geo-blocked]
+     URL: https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master_3000.m3u8
+     Logo: https://i.imgur.com/kE4Kn4u.png
      Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
+     Language: fr
      Status: geo_blocked
 
- 17. ICI Tele Estrie (Sherbrooke) (720p) [Geo-blocked]
-     URL: https://rcavlive.akamaized.net/hls/live/704016/cancksh/master_3000.m3u8|X-Forwarded-For=24.37.42.200
-     Logo: https://i.imgur.com/rQyoWsy.png
+ 14. CBXFT-DT - ICI Radio-Canada Télé Alberta (Edmonton) (720p) [Geo-blocked]
+     URL: https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master_3000.m3u8
+     Logo: https://i.imgur.com/TUBES44.png
      Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
+     Language: fr
      Status: geo_blocked
 
- 18. ICI Tele Mauricie (Trois-Rivières) (720p) [Geo-blocked]
-     URL: https://rcavlive.akamaized.net/hls/live/704021/cancktm/master_3000.m3u8|X-Forwarded-For=24.37.42.200
-     Logo: https://i.imgur.com/rQyoWsy.png
+ 15. CBUFT-DT - ICI Radio-Canada Télé Colombie-Britannique - Yukon (Vancouver) (720p) [Geo-blocked]
+     URL: https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master_3000.m3u8
+     Logo: https://i.imgur.com/bfqHfNX.png
      Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
+     Language: fr
      Status: geo_blocked
 
- 19. CFTM-DT - TVA (Adaptative) [Geo-blocked]
+ 16. CFTM-DT - TVA (Adaptative) [Geo-blocked]
      URL: https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8
      Logo: https://i.imgur.com/AvJwjcQ.jpg
      Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
      Language: en
      Status: geo_blocked
 
- 20. CFTM-DT - TVA Audio [Geo-blocked]
+ 17. CFTM-DT - TVA Audio [Geo-blocked]
      URL: https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/05.m3u8
      Logo: https://i.imgur.com/AvJwjcQ.jpg
      Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
      Language: en
+     Status: geo_blocked
+
+ 18. ICI Tele Est-Quebec (Rimouski) (720p) [Geo-blocked]
+     URL: https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master_3000.m3u8|X-Forwarded-For=24.37.42.200
+     Logo: https://i.imgur.com/rQyoWsy.png
+     Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
+     Status: geo_blocked
+
+ 19. ICI Tele Estrie (Sherbrooke) (720p) [Geo-blocked]
+     URL: https://rcavlive.akamaized.net/hls/live/704016/cancksh/master_3000.m3u8|X-Forwarded-For=24.37.42.200
+     Logo: https://i.imgur.com/rQyoWsy.png
+     Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
+     Status: geo_blocked
+
+ 20. ICI Tele Mauricie (Trois-Rivières) (720p) [Geo-blocked]
+     URL: https://rcavlive.akamaized.net/hls/live/704021/cancktm/master_3000.m3u8|X-Forwarded-For=24.37.42.200
+     Logo: https://i.imgur.com/rQyoWsy.png
+     Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
      Status: geo_blocked
 
  21. ICI Tele Ottawa-Gatineau (720p) [Geo-blocked]
@@ -875,32 +866,32 @@ GROUP: Généraliste (30 channels)
      Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
      Status: geo_blocked
 
- 22. ICI Tele Quebec (720p) [Geo-blocked]
-     URL: https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master_2500.m3u8|X-Forwarded-For=24.37.42.200
-     Logo: https://i.imgur.com/rQyoWsy.png
-     Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
-     Status: geo_blocked
-
- 23. ICI Tele Acadie (Moncton) (720p) [Geo-blocked]
-     URL: https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master_3000.m3u8|X-Forwarded-For=24.37.42.200
-     Logo: https://i.imgur.com/rQyoWsy.png
-     Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
-     Status: geo_blocked
-
- 24. ICI Tele Saguenay (720p) [Geo-blocked]
+ 22. ICI Tele Saguenay (720p) [Geo-blocked]
      URL: https://rcavlive.akamaized.net/hls/live/704023/cancktv/master_3000.m3u8|X-Forwarded-For=24.37.42.200
      Logo: https://i.imgur.com/rQyoWsy.png
      Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
      Status: geo_blocked
 
- 25. ICI Tele Alberta (Edmonton) (720p) [Geo-blocked]
-     URL: https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master_3000.m3u8|X-Forwarded-For=24.37.42.200
+ 23. ICI Tele Quebec (720p) [Geo-blocked]
+     URL: https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master_2500.m3u8|X-Forwarded-For=24.37.42.200
      Logo: https://i.imgur.com/rQyoWsy.png
      Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
      Status: geo_blocked
 
- 26. ICI Tele Ontario (Toronto) (720p) [Geo-blocked]
+ 24. ICI Tele Ontario (Toronto) (720p) [Geo-blocked]
      URL: https://rcavlive.akamaized.net/hls/live/704022/cancblft/master_3000.m3u8|X-Forwarded-For=24.37.42.200
+     Logo: https://i.imgur.com/rQyoWsy.png
+     Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
+     Status: geo_blocked
+
+ 25. ICI Tele Acadie (Moncton) (720p) [Geo-blocked]
+     URL: https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master_3000.m3u8|X-Forwarded-For=24.37.42.200
+     Logo: https://i.imgur.com/rQyoWsy.png
+     Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
+     Status: geo_blocked
+
+ 26. ICI Tele Alberta (Edmonton) (720p) [Geo-blocked]
+     URL: https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master_3000.m3u8|X-Forwarded-For=24.37.42.200
      Logo: https://i.imgur.com/rQyoWsy.png
      Source: https://github.com/Sphinxroot/QC-TV/raw/16afc34391cf7a1dbc0b6a8273476a7d3f9ca33b/Quebec.m3u
      Status: geo_blocked
@@ -954,16 +945,16 @@ GROUP: Informations Françaises (4 channels)
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
-  3. BFM TV GRANDS REPORTAGES [Geo-blocked]
-     URL: https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_GRANDSREPORTAGES/index.m3u8?start=LIVE&end=END
-     Logo: https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMGRANDSREPORTAGEScoul.png
+  3. BFM TV 2 [Geo-blocked]
+     URL: https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM2/index.m3u8?start=LIVE&end=END
+     Logo: https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFM2coul.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Language: en
      Status: geo_blocked
 
-  4. BFM TV 2 [Geo-blocked]
-     URL: https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM2/index.m3u8?start=LIVE&end=END
-     Logo: https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFM2coul.png
+  4. BFM TV GRANDS REPORTAGES [Geo-blocked]
+     URL: https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_GRANDSREPORTAGES/index.m3u8?start=LIVE&end=END
+     Logo: https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMGRANDSREPORTAGEScoul.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Language: en
      Status: geo_blocked
@@ -971,16 +962,16 @@ GROUP: Informations Françaises (4 channels)
 
 GROUP: Kids (2 channels)
 ------------------------------------------------------------
-  1. TVOKids (720p)
-     URL: https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8
-     Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tvokids-logo.svg/960px-Tvokids-logo.svg.png
+  1. Kidoodle.TV (1080p)
+     URL: https://amg07653-apmc-amg07653c9-samsung-us-8740.playouts.now.amagi.tv/playlist.m3u8
+     Logo: https://i.imgur.com/MaFtbM5.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Language: en
      Status: active
 
-  2. Kidoodle.TV (1080p)
-     URL: https://amg07653-apmc-amg07653c9-samsung-us-8740.playouts.now.amagi.tv/playlist.m3u8
-     Logo: https://i.imgur.com/MaFtbM5.png
+  2. TVOKids (720p)
+     URL: https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8
+     Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tvokids-logo.svg/960px-Tvokids-logo.svg.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Language: en
      Status: active
@@ -997,15 +988,15 @@ GROUP: Legislative (1 channels)
 
 GROUP: Lifestyle (2 channels)
 ------------------------------------------------------------
-  1. Autentic Travel (1080p)
-     URL: https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8
-     Logo: https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentictravel_white.png
+  1. PBS Travel (1080p)
+     URL: https://d3hqevbyoxtkoi.cloudfront.net/PBS_Travel.m3u8
+     Logo: https://i.imgur.com/A6GXhta.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
-  2. PBS Travel (1080p)
-     URL: https://d3hqevbyoxtkoi.cloudfront.net/PBS_Travel.m3u8
-     Logo: https://i.imgur.com/A6GXhta.png
+  2. Autentic Travel (1080p)
+     URL: https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8
+     Logo: https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentictravel_white.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
@@ -1046,33 +1037,33 @@ GROUP: Movies;Series (1 channels)
 
 GROUP: Music (30 channels)
 ------------------------------------------------------------
-  1. CKNO-FM (616p)
-     URL: https://videostream.jpbgdigital.com/NOWTV.m3u8
-     Logo: https://i.imgur.com/sF2g7KE.png
-     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Status: active
-
-  2. Qello Concerts by Stingray (1080p)
-     URL: https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
-     Logo: https://i.imgur.com/IRyFTWq.png
-     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Status: active
-
-  3. Movie Music by Stingray (1080p)
+  1. Movie Music by Stingray (1080p)
      URL: https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
      Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CSpCdAxnLpqebMLZh6h7vMPk6LYpdqkVHA&s
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
-  4. Stingray Alternative (1080p)
+  2. CKNO-FM (616p)
+     URL: https://videostream.jpbgdigital.com/NOWTV.m3u8
+     Logo: https://i.imgur.com/sF2g7KE.png
+     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
+     Status: active
+
+  3. Stingray Alternative (1080p)
      URL: https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
      Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
-  5. Stingray Cityscapes (1080p)
-     URL: https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8
-     Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZlXPCl4ze9lr2DnadYazKxuyyEEWmgO1O1Q&s
+  4. Qello Concerts by Stingray (1080p)
+     URL: https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
+     Logo: https://i.imgur.com/IRyFTWq.png
+     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
+     Status: active
+
+  5. Stingray Classic Rock (1080p)
+     URL: https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
+     Logo: https://i.imgur.com/FBgu8yB.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
@@ -1082,15 +1073,15 @@ GROUP: Music (30 channels)
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
-  7. Stingray Classic Rock (1080p)
-     URL: https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
-     Logo: https://i.imgur.com/FBgu8yB.png
+  7. Stingray Cityscapes (1080p)
+     URL: https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8
+     Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZlXPCl4ze9lr2DnadYazKxuyyEEWmgO1O1Q&s
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
-  8. Stingray Cozy Cafe (1080p)
-     URL: https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8
-     Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-PtqqxxfI0SgHcNO5YJqxdufqnVtPFwpDvQ&s
+  8. Stingray DJAZZ (1080p)
+     URL: https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
+     Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Stingray_Djazz.png/960px-Stingray_Djazz.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
@@ -1101,57 +1092,57 @@ GROUP: Music (30 channels)
      Quality: HD
      Status: active
 
- 10. Stingray DJAZZ (1080p)
-     URL: https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
-     Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Stingray_Djazz.png/960px-Stingray_Djazz.png
+ 10. Stingray Cozy Cafe (1080p)
+     URL: https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8
+     Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-PtqqxxfI0SgHcNO5YJqxdufqnVtPFwpDvQ&s
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
- 11. Stingray Easy Listening (1080p)
-     URL: https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8
-     Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png
-     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Status: active
-
- 12. Stingray Everything '80s (1080p)
+ 11. Stingray Everything '80s (1080p)
      URL: https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
      Logo: https://i.imgur.com/6E3wYrb.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
- 13. Stingray Hit List (1080p)
-     URL: https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8
-     Logo: https://i.imgur.com/lgpIwId.png
+ 12. Stingray Easy Listening (1080p)
+     URL: https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8
+     Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
- 14. Stingray Holiday Hits (1080p)
-     URL: https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8
-     Logo: https://i.imgur.com/4xVVKH8.png
-     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Status: active
-
- 15. Stingray Hot Country (1080p)
-     URL: https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
-     Logo: https://i.imgur.com/PZhxyIT.png
-     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Status: active
-
- 16. Stingray Flashback 70's (1080p)
+ 13. Stingray Flashback 70's (1080p)
      URL: https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8
      Logo: https://i.imgur.com/jf5C9QF.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
- 17. Stingray Jukebox Oldies (1080p)
-     URL: https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8
-     Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png
+ 14. Stingray Hit List (1080p)
+     URL: https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8
+     Logo: https://i.imgur.com/lgpIwId.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
- 18. Stingray Karaoke (1080p)
+ 15. Stingray Holiday Hits (1080p)
+     URL: https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8
+     Logo: https://i.imgur.com/4xVVKH8.png
+     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
+     Status: active
+
+ 16. Stingray Hot Country (1080p)
+     URL: https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
+     Logo: https://i.imgur.com/PZhxyIT.png
+     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
+     Status: active
+
+ 17. Stingray Karaoke (1080p)
      URL: https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8
      Logo: https://i.imgur.com/9TLTLS3.png
+     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
+     Status: active
+
+ 18. Stingray Holidayscapes (1080p)
+     URL: https://d10cyxntpn0bwm.cloudfront.net/master.m3u8
+     Logo: https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F9cb4b15c-8244-4499-ae2c-9a92d4cdff6d%2F13895_SHS_Plex_Logos_Holidays_1500x1000_Dark-Background.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
@@ -1161,51 +1152,51 @@ GROUP: Music (30 channels)
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
- 20. Stingray Holidayscapes (1080p)
-     URL: https://d10cyxntpn0bwm.cloudfront.net/master.m3u8
-     Logo: https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F9cb4b15c-8244-4499-ae2c-9a92d4cdff6d%2F13895_SHS_Plex_Logos_Holidays_1500x1000_Dark-Background.png
+ 20. Stingray Jukebox Oldies (1080p)
+     URL: https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8
+     Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
- 21. Stingray Naturescape (1080p)
-     URL: https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
-     Logo: https://i.imgur.com/882kd90.png
-     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Status: active
-
- 22. Stingray Pop Adult (1080p)
+ 21. Stingray Pop Adult (1080p)
      URL: https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8
      Logo: https://i.imgur.com/H2ugC9L.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
- 23. Stingray Remember the 80s
+ 22. Stingray Remember the 80s
      URL: https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/68cc5f97-cf6c-4ff7-9125-f56f272dbcb6/1.m3u8
      Logo: https://i.imgur.com/duwc8E8.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
- 24. Stingray Smooth Jazz (1080p)
-     URL: https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8
-     Logo: https://i.imgur.com/h1DsOzH.png
+ 23. Stingray Naturescape (1080p)
+     URL: https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
+     Logo: https://i.imgur.com/882kd90.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
- 25. Stingray Romance Latino (1080p)
+ 24. Stingray Romance Latino (1080p)
      URL: https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8
      Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
- 26. Stingray Stargaze (1080p)
-     URL: https://aka-live1050.delivery.roku.com/e315a33c-9101-4e32-b6ee-34fdc2988e17/t2-origin/out/v1/live.m3u8
-     Logo: https://www.stingray.com/wp-content/uploads/2026/01/stargaze_logo_200x98.png
+ 25. Stingray Smooth Jazz (1080p)
+     URL: https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8
+     Logo: https://i.imgur.com/h1DsOzH.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
- 27. Stingray Soul Storm (1080p)
+ 26. Stingray Soul Storm (1080p)
      URL: https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8
      Logo: https://i.imgur.com/dU1KC3f.png
+     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
+     Status: active
+
+ 27. Stingray The Spa (1080p)
+     URL: https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8
+     Logo: https://i.imgur.com/ywAN923.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
@@ -1215,30 +1206,30 @@ GROUP: Music (30 channels)
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
- 29. Stingray The Spa (1080p)
-     URL: https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8
-     Logo: https://i.imgur.com/ywAN923.png
+ 29. Stingray Today's Latin Pop (1080p)
+     URL: https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8
+     Logo: https://i.imgur.com/Os3kRRP.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
- 30. Stingray Today's Latin Pop (1080p)
-     URL: https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8
-     Logo: https://i.imgur.com/Os3kRRP.png
+ 30. Stingray Stargaze (1080p)
+     URL: https://aka-live1050.delivery.roku.com/e315a33c-9101-4e32-b6ee-34fdc2988e17/t2-origin/out/v1/live.m3u8
+     Logo: https://www.stingray.com/wp-content/uploads/2026/01/stargaze_logo_200x98.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
 
 GROUP: Musique (7 channels)
 ------------------------------------------------------------
-  1. TRACE LATINA
-     URL: https://amg01131-tracetv-tracelatinaes-samsungspain-d7byg.amagi.tv/playlist/amg01131-tracetv-tracelatinaes-samsungspain/playlist.m3u8
-     Logo: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/trace-latina-fr.png
+  1. TRACE URBAN
+     URL: https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+     Logo: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/trace-urban-fr.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
-  2. TRACE URBAN
-     URL: https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
-     Logo: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/trace-urban-fr.png
+  2. TRACE LATINA
+     URL: https://amg01131-tracetv-tracelatinaes-samsungspain-d7byg.amagi.tv/playlist/amg01131-tracetv-tracelatinaes-samsungspain/playlist.m3u8
+     Logo: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/trace-latina-fr.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
@@ -1257,19 +1248,19 @@ GROUP: Musique (7 channels)
      Status: active
 
   5. BBLACK! AFRICA
-     URL: https://edge11.vedge.infomaniak.com/livecast/ik:bblackafrica/manifest.m3u8
+     URL: https://edge20.vedge.infomaniak.com/livecast/ik:bblackafrica/manifest.m3u8
      Logo: https://i.ibb.co/JB18vMW/bblack.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
-  6. BBLACK! CLASSIK
+  6. BBLACK! CARIBBEAN
+     URL: https://edge20.vedge.infomaniak.com/livecast/ik:bblackcaribbean/manifest.m3u8
+     Logo: https://i.ibb.co/JB18vMW/bblack.png
+     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
+     Status: active
+
+  7. BBLACK! CLASSIK
      URL: https://edge20.vedge.infomaniak.com/livecast/ik:bblackclassik/manifest.m3u8
-     Logo: https://i.ibb.co/JB18vMW/bblack.png
-     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
-     Status: active
-
-  7. BBLACK! CARIBBEAN
-     URL: https://edge19.vedge.infomaniak.com/livecast/ik:bblackcaribbean/manifest.m3u8
      Logo: https://i.ibb.co/JB18vMW/bblack.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
@@ -1277,39 +1268,39 @@ GROUP: Musique (7 channels)
 
 GROUP: News (12 channels)
 ------------------------------------------------------------
-  1. CityNews Calgary (720p)
-     URL: https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
-     Logo: https://m.media-amazon.com/images/I/51Icdznow+L.png
-     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Language: en
-     Status: active
-
-  2. CityNews Toronto (720p)
-     URL: https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8
-     Logo: https://m.media-amazon.com/images/I/51Icdznow+L.png
-     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Language: en
-     Status: active
-
-  3. CityNews Edmonton
+  1. CityNews Edmonton
      URL: https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/Video-2Mbps.m3u8
      Logo: https://m.media-amazon.com/images/I/51Icdznow+L.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Language: en
      Status: active
 
-  4. CityNews Vancouver (720p)
-     URL: https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
+  2. CBC News Network (1080p)
+     URL: https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8
+     Logo: https://i.imgur.com/SjTdhvJ.png
+     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
+     Language: en
+     Status: active
+
+  3. CityNews Calgary (720p)
+     URL: https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
      Logo: https://m.media-amazon.com/images/I/51Icdznow+L.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Language: en
      Status: active
 
-  5. CBC News Network (1080p)
-     URL: https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8
-     Logo: https://i.imgur.com/SjTdhvJ.png
+  4. CityNews Toronto (720p)
+     URL: https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8
+     Logo: https://m.media-amazon.com/images/I/51Icdznow+L.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Language: en
+     Status: active
+
+  5. CNN HD (720p) [Geo-blocked]
+     URL: http://212.5.144.156:8080/cnn/index.m3u8
+     Logo: https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png
+     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
+     Quality: HD
      Status: active
 
   6. Fox News Channel [Geo-blocked]
@@ -1325,18 +1316,18 @@ GROUP: News (12 channels)
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
-  8. Probashi TV News (1080p)
-     URL: http://158.69.24.53:8080/probashi_tv/index.m3u8
-     Logo: https://i.imgur.com/7oTsfQ4.png
+  8. CityNews Vancouver (720p)
+     URL: https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
+     Logo: https://m.media-amazon.com/images/I/51Icdznow+L.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Language: en
      Status: active
 
-  9. CNN HD (720p) [Geo-blocked]
-     URL: http://212.5.144.156:8080/cnn/index.m3u8
-     Logo: https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png
+  9. Probashi TV News (1080p)
+     URL: http://158.69.24.53:8080/probashi_tv/index.m3u8
+     Logo: https://i.imgur.com/7oTsfQ4.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Quality: HD
+     Language: en
      Status: active
 
  10. TV Punjab (720p) [Geo-blocked]
@@ -1408,15 +1399,15 @@ GROUP: Relax (1 channels)
 
 GROUP: Régionale (10 channels)
 ------------------------------------------------------------
-  1. BFM GRAND LILLE [Geo-blocked]
-     URL: https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLILLE/index.m3u8?start=LIVE&end=END
-     Logo: https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMlillecoul.png
+  1. BFM LYON [Geo-blocked]
+     URL: https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_LYON/index.m3u8?start=LIVE&end=END
+     Logo: https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMlyoncoul.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: geo_blocked
 
-  2. BFM MARSEILLE PROVENCE [Geo-blocked]
-     URL: https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8?start=LIVE&end=END
-     Logo: https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMmarseillecoul.png
+  2. BFM GRAND LILLE [Geo-blocked]
+     URL: https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLILLE/index.m3u8?start=LIVE&end=END
+     Logo: https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMlillecoul.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: geo_blocked
 
@@ -1426,15 +1417,15 @@ GROUP: Régionale (10 channels)
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: geo_blocked
 
-  4. BFM LYON [Geo-blocked]
-     URL: https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_LYON/index.m3u8?start=LIVE&end=END
-     Logo: https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMlyoncoul.png
+  4. BFM GRAND LITTORAL [Geo-blocked]
+     URL: https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLITTORAL/index.m3u8?start=LIVE&end=END
+     Logo: https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMlittoralcoul.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: geo_blocked
 
-  5. BFM GRAND LITTORAL [Geo-blocked]
-     URL: https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLITTORAL/index.m3u8?start=LIVE&end=END
-     Logo: https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMlittoralcoul.png
+  5. BFM MARSEILLE PROVENCE [Geo-blocked]
+     URL: https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8?start=LIVE&end=END
+     Logo: https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMmarseillecoul.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: geo_blocked
 
@@ -1499,32 +1490,32 @@ GROUP: Sport (1 channels)
 
 GROUP: Sport Multiplex (11 channels)
 ------------------------------------------------------------
-  1. EQUIDIA RACING TROT
-     URL: https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racingtrot.m3u8
-     Logo: https://buddytv.netlify.app/img/no-logo.png
-     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
-     Status: active
-
-  2. EQUIDIA RACING GALOP
-     URL: https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racinggalop.m3u8
-     Logo: https://buddytv.netlify.app/img/no-logo.png
-     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
-     Status: active
-
-  3. EQUIDIA RACING MAG
+  1. EQUIDIA RACING MAG
      URL: https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racingmag.m3u8
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
-  4. EQUIDIA RACING 1
+  2. EQUIDIA RACING 1
      URL: https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing1.m3u8
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
-  5. EQUIDIA RACING 2
+  3. EQUIDIA RACING 2
      URL: https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing2.m3u8
+     Logo: https://buddytv.netlify.app/img/no-logo.png
+     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
+     Status: active
+
+  4. EQUIDIA RACING GALOP
+     URL: https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racinggalop.m3u8
+     Logo: https://buddytv.netlify.app/img/no-logo.png
+     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
+     Status: active
+
+  5. EQUIDIA RACING TROT
+     URL: https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racingtrot.m3u8
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
@@ -1535,32 +1526,32 @@ GROUP: Sport Multiplex (11 channels)
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
-  7. EQUIDIA RACING 4
-     URL: https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing4.m3u8
-     Logo: https://buddytv.netlify.app/img/no-logo.png
-     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
-     Status: active
-
-  8. EQUIDIA RACING 3
+  7. EQUIDIA RACING 3
      URL: https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing3.m3u8
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
-  9. EQUIDIA RACING 6
+  8. EQUIDIA RACING 6
      URL: https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing6.m3u8
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
- 10. EQUIDIA RACING 8
-     URL: https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing8.m3u8
+  9. EQUIDIA RACING 4
+     URL: https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing4.m3u8
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
- 11. EQUIDIA RACING 7
+ 10. EQUIDIA RACING 7
      URL: https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing7.m3u8
+     Logo: https://buddytv.netlify.app/img/no-logo.png
+     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
+     Status: active
+
+ 11. EQUIDIA RACING 8
+     URL: https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing8.m3u8
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
@@ -1596,47 +1587,47 @@ GROUP: Sports (8 channels)
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
-  2. FIFA+ United States (720p)
-     URL: https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
-     Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png
-     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Status: active
-
-  3. NFL Network (1080p)
+  2. NFL Network (1080p)
      URL: http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
      Logo: https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
-  4. Willow Sports (1080p)
-     URL: https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
-     Logo: https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png
+  3. Game+ (720p)
+     URL: https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
+     Logo: https://i.imgur.com/Lj69WbR.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
-  5. TSN The Ocho (1080p)
-     URL: https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
-     Logo: https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png
-     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Status: active
-
-  6. The Cowboy Channel Canada (1080p)
+  4. The Cowboy Channel Canada (1080p)
      URL: https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
      Logo: https://i.imgur.com/xwntWOP.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: active
 
-  7. Hard Knocks (1080p) [Not 24/7] [Geo-blocked]
+  5. Willow Sports (1080p)
+     URL: https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
+     Logo: https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png
+     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
+     Status: active
+
+  6. FIFA+ United States (720p)
+     URL: https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
+     Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png
+     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
+     Status: active
+
+  7. TSN The Ocho (1080p)
+     URL: https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
+     Logo: https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png
+     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
+     Status: active
+
+  8. Hard Knocks (1080p) [Not 24/7] [Geo-blocked]
      URL: https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-SportsTribal/121.m3u8
      Logo: https://i.imgur.com/nt9B6jx.png
      Source: https://iptv-org.github.io/iptv/countries/ca.m3u
      Status: geo_blocked
-
-  8. Game+ (720p)
-     URL: https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
-     Logo: https://i.imgur.com/Lj69WbR.png
-     Source: https://iptv-org.github.io/iptv/countries/ca.m3u
-     Status: active
 
 
 GROUP: Style de vie/Pratique (3 channels)
@@ -1648,17 +1639,17 @@ GROUP: Style de vie/Pratique (3 channels)
      Language: en
      Status: active
 
-  2. INA
-     URL: https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/ina.m3u8
-     Logo: https://buddytv.netlify.app/img/no-logo.png
-     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
-     Status: active
-
-  3. FASHION TV
+  2. FASHION TV
      URL: https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
      Logo: https://freebox.cdn.scw.iliad.fr/241_21651551ee.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Language: en
+     Status: active
+
+  3. INA
+     URL: https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/ina.m3u8
+     Logo: https://buddytv.netlify.app/img/no-logo.png
+     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
 
@@ -1677,17 +1668,17 @@ GROUP: Séries et Divertissements (8 channels)
      Language: en
      Status: geo_blocked
 
-  3. ENQUÊTES DE CHOC
-     URL: https://rakutenaa-fastmedia-enquetesdechoc-rakuten-wf6ya.amagi.tv/playlist/rakutenAA-fastmedia-enquetesdechoc-rakuten/playlist.m3u8
-     Logo: https://freebox.cdn.scw.iliad.fr/medium_E02656638_HHSEUK_007310_Flag_A_Overlay_Home_Screen_1_1_Sq_1000x1000px_Template_v02_copie_8aaa923ce1.jpg
-     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
-     Status: active
-
-  4. FRANCE TV SÉRIES
+  3. FRANCE TV SÉRIES
      URL: https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/series.m3u8
      Logo: https://i.ibb.co/9rmSGqP/frsr.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Language: en
+     Status: active
+
+  4. ENQUÊTES DE CHOC
+     URL: https://rakutenaa-fastmedia-enquetesdechoc-rakuten-wf6ya.amagi.tv/playlist/rakutenAA-fastmedia-enquetesdechoc-rakuten/playlist.m3u8
+     Logo: https://freebox.cdn.scw.iliad.fr/medium_E02656638_HHSEUK_007310_Flag_A_Overlay_Home_Screen_1_1_Sq_1000x1000px_Template_v02_copie_8aaa923ce1.jpg
+     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
   5. SONY ONE THE BLACKLIST
@@ -1723,21 +1714,21 @@ GROUP: TNT (14 channels)
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
-  2. FRANCE 2
-     URL: https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france2.m3u8
-     Logo: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-2-fr.png
-     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
-     Status: active
-
-  3. FRANCE 4
+  2. FRANCE 4
      URL: https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france4.m3u8
      Logo: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-4-fr.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
-  4. FRANCE 5
+  3. FRANCE 5
      URL: https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france5.m3u8
      Logo: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-5-fr.png
+     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
+     Status: active
+
+  4. FRANCE 2
+     URL: https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france2.m3u8
+     Logo: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-2-fr.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
@@ -1765,34 +1756,34 @@ GROUP: TNT (14 channels)
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
-  9. GULLI
-     URL: https://origin-m6web.live.6cloud.fr/out/v1/6play/6play-gulli/cmaf_q2hyb21h/hls-short-sd.m3u8
-     Logo: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/gulli-fr.png
-     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
-     Status: active
-
- 10. L'ÉQUIPE TV
+  9. L'ÉQUIPE TV
      URL: https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
      Logo: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/lequipe-fr.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Language: en
      Status: active
 
- 11. RMC STORY
+ 10. GULLI
+     URL: https://origin-m6web.live.6cloud.fr/out/v1/6play/6play-gulli/cmaf_q2hyb21h/hls-short-sd.m3u8
+     Logo: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/gulli-fr.png
+     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
+     Status: active
+
+ 11. RMC DÉCOUVERTE
+     URL: https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8
+     Logo: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/rmc-decouverte-fr.png
+     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
+     Status: active
+
+ 12. RMC STORY
      URL: https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8
      Logo: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/rmc-story-fr.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
- 12. CANAL+ EN CLAIR
+ 13. CANAL+ EN CLAIR
      URL: https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/canalplusclair-hd.m3u8
      Logo: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-fr.png
-     Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
-     Status: active
-
- 13. RMC DÉCOUVERTE
-     URL: https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8
-     Logo: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/rmc-decouverte-fr.png
      Source: https://rawcdn.githack.com/schumijo/iptv/d3c690aadfc94c4c4fc780bcbce05faa12971f0d/fr.m3u8
      Status: active
 
@@ -1812,22 +1803,6 @@ GROUP: Thématique (1 channels)
      Status: geo_blocked
 
 
-GROUP: True Crime (2 channels)
-------------------------------------------------------------
-  1. Crime Scene TV [Geo-blocked]
-     URL: https://jmp2.uk/plex-6430aa45fc3be5947780904e-685f150c593aba51f211823f.m3u8
-     Logo: https://provider-static.plex.tv/epg/cms/production/d5f7971e-9d1c-4084-a9b9-5f5e3d40c9d5/crime_scene_tv_white.png
-     Source: https://tinyurl.com/Stream2IPTV?region=fr&service=Plex
-     Language: en
-     Status: geo_blocked
-
-  2. JAIL [Geo-blocked]
-     URL: https://jmp2.uk/plex-6430aa45fc3be5947780904e-6ab5681e177d989ab41dfd4d.m3u8
-     Logo: https://provider-static.plex.tv/epg/cms/production/1c956b18-3efb-4cb4-9131-f89fc43c8344/Jail_channel_logo_4c_1500x1000RDX.png
-     Source: https://tinyurl.com/Stream2IPTV?region=fr&service=Plex
-     Status: geo_blocked
-
-
 GROUP: Uncategorized (48 channels)
 ------------------------------------------------------------
   1. BBC Top Gear France (1080p)
@@ -1842,29 +1817,30 @@ GROUP: Uncategorized (48 channels)
      Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
      Status: active
 
-  3. CGTN Français (1080p)
+  3. Beyblade (1080p)
+     URL: https://amg01796-amg01796c6-rakuten-fr-5334.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-beybladefr-rakutenfr/playlist.m3u8
+     Logo: https://buddytv.netlify.app/img/no-logo.png
+     Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
+     Status: active
+
+  4. CGTN Français (1080p)
      URL: https://amg01314-cgtn-amg01314c2-rakuten-us-1319.playouts.now.amagi.tv/cgtn-fr-rakuten/playlist.m3u8
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
      Language: fr
      Status: active
 
-  4. Beyblade (1080p)
-     URL: https://amg01796-amg01796c6-rakuten-fr-5334.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-beybladefr-rakutenfr/playlist.m3u8
-     Logo: https://buddytv.netlify.app/img/no-logo.png
-     Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
-     Status: active
-
-  5. Enquetes de Choc (1080p)
-     URL: https://fastmedia-enquetesdechoc-rakuten.amagi.tv/playlist.m3u8
-     Logo: https://buddytv.netlify.app/img/no-logo.png
-     Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
-     Status: active
-
-  6. FilmRise Binge Watch France (720p)
+  5. FilmRise Binge Watch France (720p)
      URL: https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883021
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
+     Status: active
+
+  6. Drive TV (1080p)
+     URL: https://amg01796-amg01796c2-rakuten-uk-3887.playouts.now.amagi.tv/playlist.m3u8
+     Logo: https://buddytv.netlify.app/img/no-logo.png
+     Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
+     Language: en
      Status: active
 
   7. FilmRise DeGrassi la nouvelle génération (720p)
@@ -1879,15 +1855,14 @@ GROUP: Uncategorized (48 channels)
      Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
      Status: active
 
-  9. Drive TV (1080p)
-     URL: https://amg01796-amg01796c2-rakuten-uk-3887.playouts.now.amagi.tv/playlist.m3u8
+  9. FilmRise Séries France (720p)
+     URL: https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883033
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
-     Language: en
      Status: active
 
- 10. FilmRise Séries France (720p)
-     URL: https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883033
+ 10. Enquetes de Choc (1080p)
+     URL: https://fastmedia-enquetesdechoc-rakuten.amagi.tv/playlist.m3u8
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
      Status: active
@@ -1898,33 +1873,33 @@ GROUP: Uncategorized (48 channels)
      Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
      Status: active
 
- 12. Homicide la chaîne du fait divers (1080p)
-     URL: https://rakutenaa-fastmedia-homicide-rakuten-pw6g3.amagi.tv/playlist/rakutenAA-fastmedia-homicide-rakuten/playlist.m3u8
-     Logo: https://buddytv.netlify.app/img/no-logo.png
-     Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
-     Status: active
-
- 13. France 24 FAST English (1080p)
+ 12. France 24 FAST English (1080p)
      URL: https://amg00106-amg00106c1-rakuten-uk-4654.playouts.now.amagi.tv/playlist/amg00106-france24fast-france24-rakutenuk/playlist.m3u8
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
      Language: en
      Status: active
 
- 14. INA Ardivision (1080p)
-     URL: https://fast-rakuten.okast.tv/channels/34d82f76-b51f-4bf5-9b35-769fb5904e79/a4226699-b685-4f5d-9cb6-2a6cac14c377/media_.m3u8?bpkio_sessionid=10e1f165d177-b7464277-216d-4215-847d-8dbec763f2d6&bpkio_serviceid=fa2e8c4385712f9a3b579747e448699c&category=all
+ 13. INA Ardivision (1080p)
+     URL: https://fast-rakuten.okast.tv/channels/34d82f76-b51f-4bf5-9b35-769fb5904e79/a4226699-b685-4f5d-9cb6-2a6cac14c377/media_.m3u8?bpkio_sessionid=10f1a235b161-7edc93ea-065c-4a0f-b5d6-35b79cbb3f52&bpkio_serviceid=fa2e8c4385712f9a3b579747e448699c&category=all
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
      Status: active
 
- 15. Les Anges (1080p)
-     URL: https://amg02393-awpg-amg02393c5-rakuten-uk-2463.playouts.now.amagi.tv/playlist/amg02393-awpg-lesanges-rakutenuk/playlist.m3u8
+ 14. Homicide la chaîne du fait divers (1080p)
+     URL: https://rakutenaa-fastmedia-homicide-rakuten-pw6g3.amagi.tv/playlist/rakutenAA-fastmedia-homicide-rakuten/playlist.m3u8
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
      Status: active
 
- 16. ITV Un Village Français (1080p)
+ 15. ITV Un Village Français (1080p)
      URL: https://amg00654-itv-amg00654c32-rakuten-fr-6134.playouts.now.amagi.tv/playlist/amg00654-itvstudiosfast-unvillagesfrancais-rakutenfr/playlist.m3u8
+     Logo: https://buddytv.netlify.app/img/no-logo.png
+     Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
+     Status: active
+
+ 16. Les Anges (1080p)
+     URL: https://amg02393-awpg-amg02393c5-rakuten-uk-2463.playouts.now.amagi.tv/playlist/amg02393-awpg-lesanges-rakutenuk/playlist.m3u8
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
      Status: active
@@ -1961,49 +1936,49 @@ GROUP: Uncategorized (48 channels)
      Language: en
      Status: active
 
- 22. Rakuten TV Viki Europe (720p)
+ 22. Qui Veut Gagner Des Millions La Chaîne (1080p)
+     URL: https://amg02393-awpg-amg02393c1-rakuten-uk-2461.playouts.now.amagi.tv/playlist/amg02393-awpg-quiveutgagnerdesmillions-rakutenuk/playlist.m3u8
+     Logo: https://buddytv.netlify.app/img/no-logo.png
+     Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
+     Status: active
+
+ 23. Rakuten TV Viki Europe (720p)
      URL: https://newidco-rakutenviki-2-eu.rakuten.wurl.tv/playlist.m3u8
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
      Language: en
      Status: active
 
- 23. Qui Veut Gagner Des Millions La Chaîne (1080p)
-     URL: https://amg02393-awpg-amg02393c1-rakuten-uk-2461.playouts.now.amagi.tv/playlist/amg02393-awpg-quiveutgagnerdesmillions-rakutenuk/playlist.m3u8
-     Logo: https://buddytv.netlify.app/img/no-logo.png
-     Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
-     Status: active
-
- 24. Reuters (1080p)
-     URL: https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
-     Logo: https://buddytv.netlify.app/img/no-logo.png
-     Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
-     Status: active
-
- 25. Revry Europe (Frequency backend) (720p)
-     URL: https://03e7e5beea1d42fea576037d67f531eb.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_Revry/playlist.m3u8
-     Logo: https://buddytv.netlify.app/img/no-logo.png
-     Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
-     Status: active
-
- 26. Qwest TV (1080p)
+ 24. Qwest TV (1080p)
      URL: https://rakutenaa-qwestjazz-rakuten-7enhv.amagi.tv/playlist/rakutenAA-qwestjazz-rakuten/playlist.m3u8
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
      Language: en
      Status: active
 
- 27. Trace Urban (1080p)
-     URL: https://amg01131-tracetv-amg01131c1-rakuten-us-1081.playouts.now.amagi.tv/playlist/amg01131-tracetvfast-traceurban-rakutenus/playlist.m3u8
+ 25. Reuters (1080p)
+     URL: https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
      Status: active
 
- 28. Televisa Telenovela Channel (720p)
+ 26. Televisa Telenovela Channel (720p)
      URL: https://televisa-telenovelas-3-eu.rakuten.wurl.tv/playlist.m3u8
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
      Language: en
+     Status: active
+
+ 27. Revry Europe (Frequency backend) (720p)
+     URL: https://03e7e5beea1d42fea576037d67f531eb.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_Revry/playlist.m3u8
+     Logo: https://buddytv.netlify.app/img/no-logo.png
+     Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
+     Status: active
+
+ 28. Trace Urban (1080p)
+     URL: https://amg01131-tracetv-amg01131c1-rakuten-us-1081.playouts.now.amagi.tv/playlist/amg01131-tracetvfast-traceurban-rakutenus/playlist.m3u8
+     Logo: https://buddytv.netlify.app/img/no-logo.png
+     Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
      Status: active
 
  29. Travelxp France (720p)
@@ -2024,14 +1999,14 @@ GROUP: Uncategorized (48 channels)
      Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
      Status: active
 
- 32. Wasabi la chaîne anime (1080p)
-     URL: https://amg01796-amg01796c3-rakuten-uk-2555.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-wasabii-rakutenuk/playlist.m3u8
+ 32. Vevo Pop (1080p)
+     URL: https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
      Status: active
 
- 33. Vevo Pop (1080p)
-     URL: https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
+ 33. Wasabi la chaîne anime (1080p)
+     URL: https://amg01796-amg01796c3-rakuten-uk-2555.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-wasabii-rakutenuk/playlist.m3u8
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
      Status: active
@@ -2042,14 +2017,14 @@ GROUP: Uncategorized (48 channels)
      Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
      Status: active
 
- 35. Zylo Fréquence Novelas (1080p)
-     URL: https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8
+ 35. Y'a Que La Vérité Qui Compte La Chaîne (1080p)
+     URL: https://rakutenaa-fastmedia-yaquelaverite-rakuten-81p2x.amagi.tv/playlist/rakutenAA-fastmedia-yaquelaverite-rakuten/playlist.m3u8
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
      Status: active
 
- 36. Y'a Que La Vérité Qui Compte La Chaîne (1080p)
-     URL: https://rakutenaa-fastmedia-yaquelaverite-rakuten-81p2x.amagi.tv/playlist/rakutenAA-fastmedia-yaquelaverite-rakuten/playlist.m3u8
+ 36. Zylo Fréquence Novelas (1080p)
+     URL: https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8
      Logo: https://buddytv.netlify.app/img/no-logo.png
      Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
      Status: active
@@ -2072,30 +2047,31 @@ GROUP: Uncategorized (48 channels)
      Source: https://list.iptvcat.com/my_list/33b417553a834a782ea5d4d15abbef92.m3u8
      Status: active
 
- 40. Ici Radio-Canada Télé Mauricie/Centre-du-Québec (CKTM-DT) [Geo-blocked]
-     URL: https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8?checkedby:iptvcat.com
-     Logo: 
-     Source: https://list.iptvcat.com/my_list/33b417553a834a782ea5d4d15abbef92.m3u8
-     Language: fr
-     Status: geo_blocked
-
- 41. LCN [Geo-blocked]
-     URL: https://tvalive.akamaized.net/hls/live/2014213/tvan01/tvan01.m3u8?checkedby:iptvcat.com
-     Logo: 
-     Source: https://list.iptvcat.com/my_list/33b417553a834a782ea5d4d15abbef92.m3u8
-     Status: geo_blocked
-
- 42. Cannes Lérins TV (1080p)
+ 40. Cannes Lérins TV (1080p)
      URL: https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8?checkedby:iptvcat.com
      Logo: 
      Source: https://list.iptvcat.com/my_list/33b417553a834a782ea5d4d15abbef92.m3u8
      Language: en
      Status: active
 
- 43. Noovo Cinéma (1080p)
-     URL: https://dk4ogs46bjxcw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xr1ct045l70mz/Noovo_Cinema.m3u8?checkedby:iptvcat.com
+ 41. Ici Radio-Canada Télé Mauricie/Centre-du-Québec (CKTM-DT) [Geo-blocked]
+     URL: https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8?checkedby:iptvcat.com
      Logo: 
      Source: https://list.iptvcat.com/my_list/33b417553a834a782ea5d4d15abbef92.m3u8
+     Language: fr
+     Status: geo_blocked
+
+ 42. LCN [Geo-blocked]
+     URL: https://tvalive.akamaized.net/hls/live/2014213/tvan01/tvan01.m3u8?checkedby:iptvcat.com
+     Logo: 
+     Source: https://list.iptvcat.com/my_list/33b417553a834a782ea5d4d15abbef92.m3u8
+     Status: geo_blocked
+
+ 43. Brionnais TV (720p)
+     URL: https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8?checkedby:iptvcat.com
+     Logo: 
+     Source: https://list.iptvcat.com/my_list/33b417553a834a782ea5d4d15abbef92.m3u8
+     Language: en
      Status: active
 
  44. Noovo Comédies (1080p)
@@ -2104,11 +2080,10 @@ GROUP: Uncategorized (48 channels)
      Source: https://list.iptvcat.com/my_list/33b417553a834a782ea5d4d15abbef92.m3u8
      Status: active
 
- 45. Brionnais TV (720p)
-     URL: https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8?checkedby:iptvcat.com
+ 45. Noovo Cinéma (1080p)
+     URL: https://dk4ogs46bjxcw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xr1ct045l70mz/Noovo_Cinema.m3u8?checkedby:iptvcat.com
      Logo: 
      Source: https://list.iptvcat.com/my_list/33b417553a834a782ea5d4d15abbef92.m3u8
-     Language: en
      Status: active
 
  46. TVA [Geo-blocked]
